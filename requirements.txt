@@ -1,0 +1,11 @@
+# Python 3.11 or later. The model itself runs in Ollama, not in Python.
+requests>=2.31
+pillow>=10.0
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+tqdm>=4.66
+ipywidgets>=8.1
+ipykernel>=6.29
+jupyterlab>=4.1

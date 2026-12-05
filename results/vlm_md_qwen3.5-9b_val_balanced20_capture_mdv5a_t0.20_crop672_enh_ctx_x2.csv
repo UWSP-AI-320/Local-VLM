@@ -1,0 +1,673 @@
+image_id,label,capture_id,is_common,is_night,n_images,pred_label,confidence,decided_by,seconds,raw_response,error,model,strategy,timestamp
+2020671,BEAR,2020671,False,True,2,BEAR,high,model,10.256,"{
+ ""label"": ""BEAR"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:04:21
+2020787,BEAR,2020787,False,False,3,BEAR,high,model,15.167,"{""label"": ""BEAR"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:04:31
+2020835,BEAR,2020835,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.10),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:04:46
+2020857,BEAR,2020857,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:04:46
+2020866,BEAR,2020866,False,True,3,BEAR,high,model,15.449,"{
+  ""label"": ""BEAR"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:04:46
+2034063,BEAR,2034063,False,True,3,BEAR,low,model,15.076,"{""label"": ""BEAR"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:05:02
+2045501,BEAR,2045501,False,True,2,BOBCAT,low,model,10.248,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:05:17
+2050925,BEAR,2050925,False,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.15),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:05:27
+3852966,BEAR,3852966,False,True,3,BOBCAT,low,model,15.192,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:05:27
+3868291,BEAR,3868291,False,False,3,BEAR,low,model,15.699,"{
+ ""label"": ""BEAR"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:05:42
+3980591,BEAR,3980591,False,False,3,BEAR,high,model,15.232,"{
+ ""label"": ""BEAR"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:05:58
+3994194,BEAR,3994194,False,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.07),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:06:13
+3995179,BEAR,3995179,False,False,2,BEAR,high,model,10.37,"{""label"": ""BEAR"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:06:13
+4962185,BEAR,4962185,False,True,3,BEAR,high,model,15.326,"{
+ ""label"": ""BEAR"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:06:24
+4962409,BEAR,4962409,False,False,3,BEAR,high,model,15.423,"{
+  ""label"": ""BEAR"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:06:39
+4979179,BEAR,4979179,False,True,3,BEAR,high,model,15.186,"{
+ ""label"": ""BEAR"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:06:55
+5070820,BEAR,5070820,False,True,3,BEAR,high,model,15.266,"{
+ ""label"": ""BEAR"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:07:10
+5076784,BEAR,5076784,False,True,3,BEAR,high,model,15.175,"{
+ ""label"": ""BEAR"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:07:25
+7155265,BEAR,7155265,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:07:40
+8884080,BEAR,8884080,False,True,3,BEAR,low,model,15.198,"{""label"": ""BEAR"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:07:40
+2010146,BOBCAT,2010146,False,False,3,BOBCAT,high,model,15.351,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:07:56
+2012173,BOBCAT,2012173,False,False,3,FOXRED,high,model,14.892,"{""label"": ""FOXRED"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:08:11
+2020613,BOBCAT,2020613,False,True,3,BOBCAT,low,model,15.279,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:08:26
+2032422,BOBCAT,2032422,False,False,3,BOBCAT,low,model,15.342,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:08:41
+2034093,BOBCAT,2034093,False,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.06),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:08:56
+2034097,BOBCAT,2034097,False,False,3,BOBCAT,high,model,15.188,"{""label"": ""BOBCAT"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:08:56
+2042690,BOBCAT,2042690,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:09:12
+2044891,BOBCAT,2044891,False,True,2,DEER,high,model,10.369,"{""label"": ""DEER"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:09:12
+2045817,BOBCAT,2045817,False,True,3,BOBCAT,high,model,15.096,"{""label"": ""BOBCAT"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:09:22
+2046203,BOBCAT,2046203,False,True,3,BOBCAT,high,model,15.153,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:09:37
+3027563,BOBCAT,3027563,False,True,2,COTTONTAIL,low,model,10.473,"{
+ ""label"": ""COTTONTAIL"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:09:52
+3840006,BOBCAT,3840006,False,False,3,BOBCAT,high,model,15.121,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:10:03
+5012784,BOBCAT,5012784,False,True,3,FOXRED,high,model,15.355,"{
+ ""label"": ""FOXRED"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:10:18
+5034345,BOBCAT,5034345,False,True,3,COYOTE,high,model,15.068,"{""label"": ""COYOTE"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:10:33
+5068376,BOBCAT,5068376,False,True,3,BOBCAT,high,model,15.493,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:10:49
+7998563,BOBCAT,7998563,False,False,3,BOBCAT,high,model,15.227,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:11:04
+8331674,BOBCAT,8331674,False,True,3,BOBCAT,high,model,15.178,"{""label"": ""BOBCAT"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:11:19
+8331794,BOBCAT,8331794,False,True,3,COYOTE,high,model,15.357,"{""label"": ""COYOTE"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:11:34
+9201259,BOBCAT,9201259,False,False,2,BOBCAT,high,model,10.375,"{""label"": ""BOBCAT"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:11:50
+9201544,BOBCAT,9201544,False,True,3,BOBCAT,high,model,15.204,"{""label"": ""BOBCAT"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:12:00
+2019423,COTTONTAIL,2019423,True,True,2,SNOWSHOEHARE,low,model,10.286,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:12:16
+4979054,COTTONTAIL,4979054,True,False,2,BOBCAT,low,model,0.674,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:12:26
+4979377,COTTONTAIL,4979377,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:12:27
+4987998,COTTONTAIL,4987998,True,True,3,SNOWSHOEHARE,high,model,15.158,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:12:27
+4988130,COTTONTAIL,4988130,True,True,2,SNOWSHOEHARE,high,model,10.406,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:12:42
+4994801,COTTONTAIL,4994801,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:12:52
+5031484,COTTONTAIL,5031484,True,True,2,SNOWSHOEHARE,low,model,10.241,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:12:52
+5032366,COTTONTAIL,5032366,True,True,2,FOXRED,low,model,10.083,"{""label"": ""FOXRED"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:13:02
+5034888,COTTONTAIL,5034888,True,True,2,BOBCAT,low,model,10.281,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:13:13
+5035168,COTTONTAIL,5035168,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:13:23
+6979925,COTTONTAIL,6979925,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:13:23
+8121656,COTTONTAIL,8121656,True,True,2,SNOWSHOEHARE,low,model,10.598,"{
+ ""label"": ""SNOWSHOEHARE"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:13:23
+8171778,COTTONTAIL,8171778,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:13:33
+8328402,COTTONTAIL,8328402,True,True,2,SNOWSHOEHARE,low,model,10.411,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:13:33
+8328735,COTTONTAIL,8328735,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:13:44
+8330243,COTTONTAIL,8330243,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:13:44
+8330524,COTTONTAIL,8330524,True,True,3,SNOWSHOEHARE,low,model,15.365,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:13:44
+8330533,COTTONTAIL,8330533,True,True,3,SNOWSHOEHARE,low,model,14.986,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:13:59
+8335405,COTTONTAIL,8335405,True,True,2,SNOWSHOEHARE,high,model,10.686,"{
+ ""label"": ""SNOWSHOEHARE"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:14:14
+8335645,COTTONTAIL,8335645,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:14:25
+3858227,COYOTE,3858227,True,False,2,BOBCAT,high,model,10.209,"{""label"": ""BOBCAT"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:14:25
+4001651,COYOTE,4001651,True,True,2,COYOTE,high,model,10.486,"{""label"": ""COYOTE"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:14:35
+4933289,COYOTE,4933289,True,True,3,COYOTE,high,model,15.368,"{
+ ""label"": ""COYOTE"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:14:46
+4933290,COYOTE,4933290,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.11),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:15:01
+4935762,COYOTE,4935762,True,True,2,FOXRED,high,model,10.312,"{""label"": ""FOXRED"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:15:01
+4955795,COYOTE,4955795,True,True,3,COYOTE,high,model,15.343,"{
+ ""label"": ""COYOTE"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:15:12
+4988264,COYOTE,4988264,True,True,2,SNOWSHOEHARE,low,model,10.326,"{
+ ""label"": ""SNOWSHOEHARE"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:15:27
+5032892,COYOTE,5032892,True,True,2,COYOTE,high,model,10.638,"{
+ ""label"": ""COYOTE"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:15:37
+5068622,COYOTE,5068622,True,True,3,BOBCAT,high,model,15.549,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:15:48
+6962989,COYOTE,6962989,True,True,3,COYOTE,high,model,15.036,"{
+ ""label"": ""COYOTE"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:16:04
+7154782,COYOTE,7154782,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.11),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:16:19
+7923350,COYOTE,7923350,True,True,3,COYOTE,high,model,15.548,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:16:19
+8328474,COYOTE,8328474,True,True,3,COYOTE,high,model,15.366,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:16:34
+8328541,COYOTE,8328541,True,True,3,COYOTE,high,model,15.184,"{
+ ""label"": ""COYOTE"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:16:50
+8330228,COYOTE,8330228,True,True,3,SNOWSHOEHARE,high,model,15.942,"{
+ ""label"": ""SNOWSHOEHARE"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:17:05
+8331146,COYOTE,8331146,True,True,3,BOBCAT,low,model,15.335,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:17:21
+8332156,COYOTE,8332156,True,True,3,COYOTE,high,model,15.373,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:17:36
+8332324,COYOTE,8332324,True,True,2,COYOTE,high,model,10.572,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:17:52
+8333953,COYOTE,8333953,True,True,3,DEER,low,model,15.056,"{""label"": ""DEER"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:18:02
+8342148,COYOTE,8342148,True,True,3,COYOTE,high,model,16.107,"{""label"": ""COYOTE"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:18:17
+2023644,DEER,2023644,True,True,2,DEER,high,model,10.253,"{
+ ""label"": ""DEER"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:18:33
+2024469,DEER,2024469,True,False,3,DEER,high,model,15.188,"{
+ ""label"": ""DEER"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:18:44
+2032059,DEER,2032059,True,False,3,DEER,high,model,15.333,"{
+ ""label"": ""DEER"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:18:59
+2990605,DEER,2990605,True,False,2,SNOWSHOEHARE,low,model,10.687,"{
+ ""label"": ""SNOWSHOEHARE"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:19:14
+3040018,DEER,3040018,True,False,3,COYOTE,low,model,15.151,"{
+ ""label"": ""COYOTE"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:19:25
+3852785,DEER,3852785,True,False,3,DEER,high,model,15.251,"{
+ ""label"": ""DEER"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:19:40
+3981845,DEER,3981845,True,False,3,DEER,high,model,15.242,"{
+ ""label"": ""DEER"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:19:55
+3982613,DEER,3982613,True,False,3,DEER,high,model,15.281,"{
+ ""label"": ""DEER"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:20:11
+4987751,DEER,4987751,True,False,3,DEER,high,model,15.228,"{
+ ""label"": ""DEER"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:20:26
+4991900,DEER,4991900,True,True,3,DEER,high,model,15.483,"{
+ ""label"": ""DEER"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:20:41
+4992286,DEER,4992286,True,True,3,DEER,high,model,15.213,"{""label"": ""DEER"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:20:57
+5067605,DEER,5067605,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:21:12
+5069917,DEER,5069917,True,False,2,DEER,high,model,10.332,"{
+ ""label"": ""DEER"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:21:12
+5071502,DEER,5071502,True,True,3,DEER,high,model,15.13,"{""label"": ""DEER"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:21:22
+7915564,DEER,7915564,True,False,3,BOBCAT,low,model,15.281,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:21:38
+7925473,DEER,7925473,True,False,3,DEER,high,model,15.389,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:21:53
+7947884,DEER,7947884,True,True,3,DEER,high,model,15.221,"{
+ ""label"": ""DEER"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:22:08
+8011930,DEER,8011930,True,True,3,DEER,high,model,15.234,"{
+ ""label"": ""DEER"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:22:24
+8892108,DEER,8892108,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:22:39
+8902947,DEER,8902947,True,True,3,DEER,high,model,15.343,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:22:39
+2031286,ELK,2031286,True,True,3,DEER,high,model,15.063,"{""label"": ""DEER"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:22:54
+2032871,ELK,2032871,True,True,3,DEER,high,model,15.4,"{
+ ""label"": ""DEER"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:23:09
+2043720,ELK,2043720,True,True,3,ELK,low,model,15.131,"{""label"": ""ELK"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:23:25
+2043886,ELK,2043886,True,True,3,ELK,high,model,15.582,"{""label"": ""ELK"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:23:40
+2044229,ELK,2044229,True,True,3,DEER,high,model,15.234,"{""label"": ""DEER"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:23:56
+2044294,ELK,2044294,True,True,3,COYOTE,high,model,15.332,"{
+ ""label"": ""COYOTE"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:24:11
+2044442,ELK,2044442,True,False,3,ELK,high,model,15.326,"{
+ ""label"": ""ELK"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:24:26
+2046599,ELK,2046599,True,False,3,ELK,high,model,15.208,"{
+ ""label"": ""ELK"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:24:42
+2046684,ELK,2046684,True,True,3,ELK,high,model,15.303,"{
+ ""label"": ""ELK"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:24:57
+2046963,ELK,2046963,True,True,3,ELK,high,model,15.315,"{
+  ""label"": ""ELK"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:25:12
+2047111,ELK,2047111,True,False,3,ELK,high,model,15.426,"{
+ ""label"": ""ELK"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:25:27
+2047289,ELK,2047289,True,True,3,DEER,high,model,15.451,"{""label"": ""DEER"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:25:43
+2047298,ELK,2047298,True,True,3,DEER,high,model,15.485,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:25:58
+2048838,ELK,2048838,True,False,2,ELK,high,model,10.553,"{
+ ""label"": ""ELK"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:26:14
+5034612,ELK,5034612,True,False,3,BOBCAT,low,model,16.174,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:26:24
+7917169,ELK,7917169,True,False,3,DEER,high,model,15.313,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:26:41
+7992136,ELK,7992136,True,False,3,ELK,high,model,15.208,"{
+ ""label"": ""ELK"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:26:56
+8325748,ELK,8325748,True,True,3,DEER,high,model,14.982,"{""label"": ""DEER"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:27:11
+8885093,ELK,8885093,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:27:26
+8887835,ELK,8887835,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:27:26
+2023056,FOXGRAY,2023056,False,True,2,BOBCAT,low,model,10.761,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:27:26
+2031313,FOXGRAY,2031313,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.12),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:27:37
+2048343,FOXGRAY,2048343,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.11),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:27:37
+3876149,FOXGRAY,3876149,False,True,2,SNOWSHOEHARE,low,model,11.616,"{
+ ""label"": ""SNOWSHOEHARE"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:27:37
+3881491,FOXGRAY,3881491,False,True,3,COYOTE,high,model,16.121,"{
+ ""label"": ""COYOTE"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:27:49
+3998936,FOXGRAY,3998936,False,True,3,COYOTE,high,model,15.007,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:28:05
+4000601,FOXGRAY,4000601,False,True,3,BOBCAT,low,model,14.979,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:28:20
+4933203,FOXGRAY,4933203,False,True,3,FOXRED,high,model,15.344,"{""label"": ""FOXRED"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:28:35
+4934098,FOXGRAY,4934098,False,True,3,FOXRED,high,model,15.378,"{
+ ""label"": ""FOXRED"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:28:50
+4935879,FOXGRAY,4935879,False,True,3,BOBCAT,high,model,15.516,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:29:06
+4978424,FOXGRAY,4978424,False,True,3,COYOTE,high,model,15.406,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:29:21
+4980666,FOXGRAY,4980666,False,True,3,COYOTE,high,model,15.199,"{
+ ""label"": ""COYOTE"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:29:37
+5031799,FOXGRAY,5031799,False,True,3,SNOWSHOEHARE,low,model,15.213,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:29:52
+5077132,FOXGRAY,5077132,False,True,2,BOBCAT,low,model,10.288,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:30:07
+5085590,FOXGRAY,5085590,False,True,2,SNOWSHOEHARE,low,model,10.783,"{
+ ""label"": ""SNOWSHOEHARE"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:30:17
+6973583,FOXGRAY,6973583,False,True,3,SNOWSHOEHARE,low,model,15.139,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:30:28
+6978358,FOXGRAY,6978358,False,True,3,COYOTE,high,model,15.577,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:30:43
+6978568,FOXGRAY,6978568,False,True,2,SNOWSHOEHARE,high,model,10.79,"{
+ ""label"": ""SNOWSHOEHARE"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:30:59
+8335666,FOXGRAY,8335666,False,True,2,SNOWSHOEHARE,low,model,11.269,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:31:10
+8342147,FOXGRAY,8342147,False,True,3,COYOTE,high,model,16.792,"{
+ ""label"": ""COYOTE"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:31:21
+2020564,FOXRED,2020564,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:31:38
+2021001,FOXRED,2021001,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.08),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:31:38
+2025098,FOXRED,2025098,False,True,3,DEER,high,model,15.22,"{""label"": ""DEER"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:31:38
+2025125,FOXRED,2025125,False,False,3,COYOTE,high,model,15.292,"{
+ ""label"": ""COYOTE"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:31:53
+2047895,FOXRED,2047895,False,True,3,SNOWSHOEHARE,low,model,15.021,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:32:09
+2967395,FOXRED,2967395,False,True,2,FOXRED,high,model,10.769,"{
+ ""label"": ""FOXRED"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:32:24
+3862858,FOXRED,3862858,False,False,2,BOBCAT,low,model,10.697,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:32:34
+4933276,FOXRED,4933276,False,True,3,FOXRED,high,model,15.413,"{""label"": ""FOXRED"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:32:45
+4935899,FOXRED,4935899,False,True,2,BOBCAT,low,model,10.38,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:33:01
+4944563,FOXRED,4944563,False,True,3,FOXRED,high,model,15.339,"{""label"": ""FOXRED"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:33:11
+4944567,FOXRED,4944567,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.11),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:33:26
+4944649,FOXRED,4944649,False,True,3,FOXRED,low,model,15.153,"{
+ ""label"": ""FOXRED"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:33:26
+5069185,FOXRED,5069185,False,True,3,FOXRED,low,model,15.781,"{""label"": ""FOXRED"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:33:42
+5074180,FOXRED,5074180,False,True,2,FOXRED,high,model,10.39,"{""label"": ""FOXRED"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:33:57
+6958250,FOXRED,6958250,False,True,2,FOXRED,high,model,10.317,"{""label"": ""FOXRED"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:34:08
+7157377,FOXRED,7157377,False,True,2,BOBCAT,high,model,10.595,"{""label"": ""BOBCAT"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:34:18
+7983094,FOXRED,7983094,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.13),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:34:29
+8328904,FOXRED,8328904,False,True,3,FOXRED,high,model,16.111,"{
+  ""label"": ""FOXRED"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:34:29
+8328910,FOXRED,8328910,False,True,2,FOXRED,high,model,11.73,"{
+ ""label"": ""FOXRED"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:34:45
+8902582,FOXRED,8902582,False,True,3,SNOWSHOEHARE,low,model,14.995,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:34:57
+4954910,OPOSSUM,4954910,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:35:12
+4955236,OPOSSUM,4955236,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:35:12
+4979455,OPOSSUM,4979455,False,True,3,BOBCAT,low,model,14.99,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:35:12
+4986657,OPOSSUM,4986657,False,True,3,BOBCAT,low,model,15.208,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:35:27
+5010122,OPOSSUM,5010122,False,True,3,SQUIRRELSANDCHIPMUNKS,low,model,15.921,"{""label"": ""SQUIRRELSANDCHIPMUNKS"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:35:42
+5068537,OPOSSUM,5068537,False,True,3,BOBCAT,low,model,15.984,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:35:58
+5074375,OPOSSUM,5074375,False,True,2,SNOWSHOEHARE,low,model,10.314,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:36:14
+5074440,OPOSSUM,5074440,False,True,3,BOBCAT,low,model,14.842,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:36:24
+6957592,OPOSSUM,6957592,False,True,3,SQUIRRELSANDCHIPMUNKS,high,model,15.344,"{""label"": ""SQUIRRELSANDCHIPMUNKS"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:36:39
+6961465,OPOSSUM,6961465,False,True,3,SNOWSHOEHARE,low,model,15.814,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:36:55
+7925370,OPOSSUM,7925370,False,True,3,RACCOON,high,model,16.03,"{""label"": ""RACCOON"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:37:10
+7925514,OPOSSUM,7925514,False,True,3,OPOSSUM,high,model,15.309,"{
+  ""label"": ""OPOSSUM"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:37:26
+7925578,OPOSSUM,7925578,False,True,3,OPOSSUM,high,model,15.214,"{""label"": ""OPOSSUM"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:37:42
+8018377,OPOSSUM,8018377,False,True,3,RACCOON,high,model,16.059,"{""label"": ""RACCOON"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:37:57
+8023771,OPOSSUM,8023771,False,True,3,OPOSSUM,high,model,15.641,"{""label"": ""OPOSSUM"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:38:13
+8140723,OPOSSUM,8140723,False,True,3,OPOSSUM,high,model,15.102,"{""label"": ""OPOSSUM"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:38:29
+8173044,OPOSSUM,8173044,False,True,2,RACCOON,high,model,10.697,"{
+ ""label"": ""RACCOON"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:38:44
+8328005,OPOSSUM,8328005,False,True,3,SNOWSHOEHARE,low,model,16.069,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:38:55
+8328854,OPOSSUM,8328854,False,True,2,SNOWSHOEHARE,low,model,10.585,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:39:11
+8331827,OPOSSUM,8331827,False,True,3,OPOSSUM,high,model,14.886,"{""label"": ""OPOSSUM"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:39:21
+2010250,PORCUPINE,2010250,False,True,3,BOBCAT,low,model,14.948,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:39:36
+2010260,PORCUPINE,2010260,False,True,3,BEAR,low,model,16.247,"{
+ ""label"": ""BEAR"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:39:51
+2014722,PORCUPINE,2014722,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:40:08
+2014731,PORCUPINE,2014731,False,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:40:08
+2020181,PORCUPINE,2020181,False,True,3,SNOWSHOEHARE,low,model,15.375,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:40:08
+2020226,PORCUPINE,2020226,False,True,3,BEAR,low,model,14.931,"{
+ ""label"": ""BEAR"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:40:23
+2021316,PORCUPINE,2021316,False,True,3,BOBCAT,low,model,15.572,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:40:38
+2033753,PORCUPINE,2033753,False,True,3,SNOWSHOEHARE,low,model,15.47,"{
+ ""label"": ""SNOWSHOEHARE"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:40:54
+2034109,PORCUPINE,2034109,False,True,3,BEAR,high,model,15.244,"{
+ ""label"": ""BEAR"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:41:09
+3041883,PORCUPINE,3041883,False,False,3,BOBCAT,low,model,15.255,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:41:24
+3876508,PORCUPINE,3876508,False,True,3,BOBCAT,low,model,15.542,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:41:40
+3993582,PORCUPINE,3993582,False,True,2,SNOWSHOEHARE,low,model,10.638,"{
+ ""label"": ""SNOWSHOEHARE"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:41:55
+4962166,PORCUPINE,4962166,False,True,2,BEAR,low,model,10.312,"{
+ ""label"": ""BEAR"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:42:06
+5015156,PORCUPINE,5015156,False,True,3,BOBCAT,high,model,16.118,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:42:16
+5033861,PORCUPINE,5033861,False,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:42:32
+5067375,PORCUPINE,5067375,False,False,3,BOBCAT,low,model,14.922,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:42:32
+5075666,PORCUPINE,5075666,False,False,3,BEAR,high,model,14.886,"{
+ ""label"": ""BEAR"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:42:47
+7952593,PORCUPINE,7952593,False,True,3,PORCUPINE,high,model,15.939,"{
+  ""label"": ""PORCUPINE"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:43:02
+8117335,PORCUPINE,8117335,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:43:18
+8886144,PORCUPINE,8886144,False,True,3,BOBCAT,high,model,16.21,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:43:18
+2032189,RACCOON,2032189,True,True,2,SNOWSHOEHARE,low,model,10.382,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:43:34
+2045485,RACCOON,2045485,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.06),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:43:45
+3867567,RACCOON,3867567,True,True,3,RACCOON,high,model,15.444,"{
+ ""label"": ""RACCOON"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:43:45
+3875364,RACCOON,3875364,True,True,3,BOBCAT,high,model,15.901,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:44:00
+3882443,RACCOON,3882443,True,True,3,RACCOON,high,model,16.263,"{
+ ""label"": ""RACCOON"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:44:16
+3920134,RACCOON,3920134,True,True,3,RACCOON,high,model,15.168,"{
+  ""label"": ""RACCOON"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:44:33
+4002239,RACCOON,4002239,True,True,3,RACCOON,high,model,15.149,"{
+ ""label"": ""RACCOON"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:44:48
+4935442,RACCOON,4935442,True,True,3,SQUIRRELSANDCHIPMUNKS,high,model,15.399,"{""label"": ""SQUIRRELSANDCHIPMUNKS"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:45:03
+4980736,RACCOON,4980736,True,True,2,SNOWSHOEHARE,low,model,10.417,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:45:18
+5006565,RACCOON,5006565,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:45:29
+5032862,RACCOON,5032862,True,True,3,RACCOON,high,model,15.453,"{
+ ""label"": ""RACCOON"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:45:29
+5073560,RACCOON,5073560,True,True,3,BOBCAT,high,model,15.594,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:45:44
+7920511,RACCOON,7920511,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.08),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:46:00
+8144903,RACCOON,8144903,True,True,3,RACCOON,high,model,15.142,"{""label"": ""RACCOON"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:46:00
+8153773,RACCOON,8153773,True,True,3,RACCOON,high,model,15.217,"{""label"": ""RACCOON"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:46:15
+8159432,RACCOON,8159432,True,True,3,RACCOON,high,model,15.062,"{""label"": ""RACCOON"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:46:30
+8327654,RACCOON,8327654,True,True,3,RACCOON,high,model,15.623,"{
+ ""label"": ""RACCOON"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:46:45
+8329909,RACCOON,8329909,True,True,3,RACCOON,high,model,15.412,"{""label"": ""RACCOON"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:47:01
+8329973,RACCOON,8329973,True,True,3,BOBCAT,high,model,15.474,"{
+ ""label"": ""BOBCAT"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:47:17
+8331295,RACCOON,8331295,True,True,3,BOBCAT,high,model,15.814,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:47:32
+2021771,SNOWSHOEHARE,2021771,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:47:48
+2954686,SNOWSHOEHARE,2954686,False,True,3,COTTONTAIL,high,model,16.272,"{
+  ""label"": ""COTTONTAIL"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:47:48
+2977988,SNOWSHOEHARE,2977988,False,True,3,COTTONTAIL,low,model,14.602,"{""label"": ""COTTONTAIL"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:48:04
+2979384,SNOWSHOEHARE,2979384,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:48:19
+2979391,SNOWSHOEHARE,2979391,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.16),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:48:19
+2979458,SNOWSHOEHARE,2979458,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.13),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:48:19
+2980768,SNOWSHOEHARE,2980768,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.15),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:48:19
+2980771,SNOWSHOEHARE,2980771,False,True,3,SNOWSHOEHARE,low,model,15.2,"{
+ ""label"": ""SNOWSHOEHARE"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:48:19
+2981320,SNOWSHOEHARE,2981320,False,True,3,COTTONTAIL,low,model,15.367,"{""label"": ""COTTONTAIL"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:48:34
+3028892,SNOWSHOEHARE,3028892,False,True,3,SNOWSHOEHARE,high,model,16.223,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:48:50
+3946914,SNOWSHOEHARE,3946914,False,True,3,SNOWSHOEHARE,low,model,14.904,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:49:06
+8130651,SNOWSHOEHARE,8130651,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:49:21
+8330478,SNOWSHOEHARE,8330478,False,True,3,SNOWSHOEHARE,low,model,15.024,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:49:21
+8330768,SNOWSHOEHARE,8330768,False,True,2,COYOTE,high,model,10.87,"{""label"": ""COYOTE"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:49:36
+8885533,SNOWSHOEHARE,8885533,False,True,3,SNOWSHOEHARE,high,model,16.16,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:49:47
+8901717,SNOWSHOEHARE,8901717,False,True,2,SNOWSHOEHARE,high,model,9.987,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:50:03
+8901950,SNOWSHOEHARE,8901950,False,True,3,COTTONTAIL,high,model,14.802,"{""label"": ""COTTONTAIL"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:50:13
+8902533,SNOWSHOEHARE,8902533,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:50:28
+8902546,SNOWSHOEHARE,8902546,False,True,3,BOBCAT,low,model,15.726,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:50:28
+8903890,SNOWSHOEHARE,8903890,False,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.16),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:50:43
+2012980,SQUIRRELSANDCHIPMUNKS,2012980,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.15),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:50:43
+2023190,SQUIRRELSANDCHIPMUNKS,2023190,True,False,2,SNOWSHOEHARE,low,model,10.799,"{
+ ""label"": ""SNOWSHOEHARE"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:50:43
+2039861,SQUIRRELSANDCHIPMUNKS,2039861,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.11),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:50:54
+3020028,SQUIRRELSANDCHIPMUNKS,3020028,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:50:54
+3041035,SQUIRRELSANDCHIPMUNKS,3041035,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:50:54
+3928047,SQUIRRELSANDCHIPMUNKS,3928047,True,False,3,BOBCAT,low,model,15.678,"{""label"": ""BOBCAT"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:50:54
+3979446,SQUIRRELSANDCHIPMUNKS,3979446,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.16),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:51:10
+3983153,SQUIRRELSANDCHIPMUNKS,3983153,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.07),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:51:10
+4933859,SQUIRRELSANDCHIPMUNKS,4933859,True,False,3,COTTONTAIL,low,model,14.772,"{""label"": ""COTTONTAIL"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:51:10
+4935215,SQUIRRELSANDCHIPMUNKS,4935215,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:51:25
+4954262,SQUIRRELSANDCHIPMUNKS,4954262,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.10),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:51:25
+4954920,SQUIRRELSANDCHIPMUNKS,4954920,True,False,3,SNOWSHOEHARE,low,model,15.033,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:51:25
+4962822,SQUIRRELSANDCHIPMUNKS,4962822,True,False,3,SNOWSHOEHARE,low,model,15.052,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""low""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:51:40
+5068997,SQUIRRELSANDCHIPMUNKS,5068997,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:51:55
+5069447,SQUIRRELSANDCHIPMUNKS,5069447,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:51:55
+5071381,SQUIRRELSANDCHIPMUNKS,5071381,True,False,2,SNOWSHOEHARE,low,model,11.414,"{
+ ""label"": ""SNOWSHOEHARE"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:51:55
+6958521,SQUIRRELSANDCHIPMUNKS,6958521,True,False,2,SQUIRRELSANDCHIPMUNKS,high,model,10.814,"{
+ ""label"": ""SQUIRRELSANDCHIPMUNKS"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:52:06
+8132617,SQUIRRELSANDCHIPMUNKS,8132617,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:52:17
+8885195,SQUIRRELSANDCHIPMUNKS,8885195,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:52:17
+8901789,SQUIRRELSANDCHIPMUNKS,8901789,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.17),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:52:17
+2009439,TURKEY,2009439,True,False,3,BOBCAT,high,model,15.285,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:52:17
+2018632,TURKEY,2018632,True,False,3,TURKEY,high,model,15.209,"{
+  ""label"": ""TURKEY"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:52:33
+2033823,TURKEY,2033823,True,False,2,TURKEY,high,model,10.797,"{
+ ""label"": ""TURKEY"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:52:48
+3836475,TURKEY,3836475,True,False,3,TURKEY,high,model,16.465,"{""label"": ""TURKEY"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:52:59
+3836585,TURKEY,3836585,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.05),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:53:15
+3862677,TURKEY,3862677,True,False,3,TURKEY,high,model,15.043,"{
+  ""label"": ""TURKEY"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:53:15
+3879841,TURKEY,3879841,True,False,3,TURKEY,high,model,15.446,"{
+  ""label"": ""TURKEY"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:53:30
+3960517,TURKEY,3960517,True,False,3,TURKEY,high,model,15.197,"{
+ ""label"": ""TURKEY"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:53:46
+3983692,TURKEY,3983692,True,True,3,TURKEY,high,model,15.151,"{
+  ""label"": ""TURKEY"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:54:01
+3983694,TURKEY,3983694,True,True,3,TURKEY,high,model,15.475,"{
+ ""label"": ""TURKEY"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:54:16
+3995168,TURKEY,3995168,True,False,3,TURKEY,high,model,16.369,"{
+ ""label"": ""TURKEY"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:54:32
+3995312,TURKEY,3995312,True,False,3,TURKEY,high,model,15.028,"{
+  ""label"": ""TURKEY"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:54:48
+5033317,TURKEY,5033317,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:55:03
+5069914,TURKEY,5069914,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:55:03
+6957725,TURKEY,6957725,True,False,3,TURKEY,high,model,14.785,"{
+  ""label"": ""TURKEY"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:55:03
+7926242,TURKEY,7926242,True,False,3,TURKEY,high,model,15.347,"{
+  ""label"": ""TURKEY"",
+  ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:55:18
+7954679,TURKEY,7954679,True,False,3,TURKEY,high,model,16.116,"{
+ ""label"": ""TURKEY"",
+ ""confidence"": ""high""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:55:33
+7954700,TURKEY,7954700,True,False,3,TURKEY,low,model,16.147,"{
+ ""label"": ""TURKEY"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:55:50
+8327621,TURKEY,8327621,True,False,3,BOBCAT,high,model,14.962,"{""label"": ""BOBCAT"", ""confidence"": ""high""}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:06
+8331882,TURKEY,8331882,True,False,3,TURKEY,low,model,14.944,"{
+ ""label"": ""TURKEY"",
+ ""confidence"": ""low""
+}",,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:21
+2025067,blank,2025067,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.07),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+2032181,blank,2032181,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+2041064,blank,2041064,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+2043388,blank,2043388,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+2046853,blank,2046853,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+2048038,blank,2048038,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+2968688,blank,2968688,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+2977950,blank,2977950,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+2981793,blank,2981793,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+2989168,blank,2989168,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+2989825,blank,2989825,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+2993784,blank,2993784,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+3016499,blank,3016499,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+3016748,blank,3016748,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+3017899,blank,3017899,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+3030692,blank,3030692,True,True,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: 0.07),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+3030850,blank,3030850,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+3031321,blank,3031321,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+3043931,blank,3043931,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
+3981822,blank,3981822,True,False,0,blank,,detector,0.0,detector: no animal box >= 0.20 (best animal box: none),,qwen3.5:9b,mdv5a_t0.20_crop672_enh_ctx_x2,2026-12-04T19:56:36
