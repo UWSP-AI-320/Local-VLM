@@ -1,0 +1,5 @@
+model,images,macro_f1,accuracy
+B0_baseline_grouped_s42,1352,0.5779,0.6087
+B0_baseline_grouped_s43,1352,0.5688,0.5865
+B0_baseline_grouped_s44,1352,0.5549,0.5828
+VLM qwen3.5:9b,1352,0.3368,0.3602

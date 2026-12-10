@@ -37,7 +37,7 @@ class PredictionRunner:
         self._max_consecutive_errors = max_consecutive_errors
 
     def classify_one(self, row: pd.Series) -> dict:
-        """Classify one sample (a photo or a capture). Errors are recorded, not raised."""
+        """Classify one sample (one photo). Errors are recorded, not raised."""
         record = {col: row[col] for col in ["image_id", "label", "capture_id", "is_common", "is_night"]}
         record.update(model=self._classifier.name, strategy=self._strategy.name,
                       timestamp=datetime.now().isoformat(timespec="seconds"))
@@ -105,7 +105,7 @@ class PredictionRunner:
 
 # --- saved runs ------------------------------------------------------------------
 DERIVED_SUFFIXES = ("_summary", "_per_class", "_confusion", "_breakdown", "_wrong", "_vs_b0",
-                    "_vs_humans", "_vs_detector", "_vs_detector_per_class")
+                    "_vs_pipeline", "_vs_pipeline_per_class")
 
 
 def load_results(path: Path) -> pd.DataFrame:

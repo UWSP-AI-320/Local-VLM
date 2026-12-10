@@ -1,10 +1,15 @@
-"""Notebook control panels (ipywidgets).
+"""Notebook control panels (ipywidgets) and the run names.
 
-- Controls / RunConfig:                 vlm_zero_shot.ipynb (the first run)
-- DetectorControls / DetectorRunConfig: the MegaDetector notebooks, one per photo source
-  (vlm_md_validation, vlm_md_test, vlm_md_own_photos). Each notebook gives
-  its own source list (VALIDATION_SOURCES, TEST_SOURCES, OWN_SOURCES).
-- DirectControls / DirectRunConfig: vlm_own_photos_direct.ipynb (no detector).
+There are two datasets (lowres, highres) and two pipelines:
+
+- base:         the VLM gets each full photo (BaseControls / BaseRunConfig).
+- megadetector: MegaDetector finds the animal, the VLM gets crops
+                (DetectorControls / DetectorRunConfig).
+
+The dataset and the number of photos per class come from the notebook and the
+settings, not from the panel, so that every notebook uses the same photos.
+
+Run file names: <dataset>_<pipeline>_<model>_n<per class>_<strategy>.csv
 """
 
 from __future__ import annotations
@@ -12,7 +17,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Mapping
+from typing import ClassVar
 
 import ipywidgets as w
 from IPython.display import display
@@ -20,232 +25,126 @@ from IPython.display import display
 MODEL_CHOICES = ["qwen3.5:9b", "qwen3.5:4b", "qwen3-vl:8b-instruct", "qwen3-vl:4b-instruct",
                  "gemma4:e4b"]
 DETECTOR_CHOICES = ["MDV5A", "MDV5B", "MDV1000-REDWOOD", "MDV1000-SPRUCE"]
+PIPELINES = ("base", "megadetector")
+SITE_LIST_HELP = "Answer list: only the classes in this photo set"
+WIDE, STYLE = w.Layout(width="540px"), {"description_width": "130px"}
 
 
 def _safe(text: str) -> str:
     return re.sub(r"[^A-Za-z0-9.]+", "-", text).strip("-")
 
 
-def _source_tag(source: str, per_class: int, total: int = 0, min_per_class: int = 0) -> str:
-    if source.endswith("balanced"):
-        return f"{source}{per_class}"
-    if source.endswith("representative"):
-        return f"{source}{total}m{min_per_class}"
-    return source
-
-
-# --- vlm_zero_shot.ipynb (first run) ----------------------------------------
-SOURCES = {
-    "Audit photos (330)": "audit",
-    "Grouped test, balanced (N per class)": "test_balanced",
-    "Grouped test, full (7,704)": "test_full",
-}
+def run_prefix(dataset: str, pipeline: str, model: str, per_class: int) -> str:
+    """The start of the run file names of one dataset, pipeline, model and sample size."""
+    return f"{dataset}_{pipeline}_{_safe(model)}_n{per_class}_"
 
 
 @dataclass(frozen=True)
 class RunConfig:
-    model: str
-    source: str
+    """Values that both pipelines share."""
+    pipeline: ClassVar[str] = ""
+    dataset: str
     per_class: int
-    max_side: int
-    limit: int | None
-
-    def output_csv(self, output_dir: Path) -> Path:
-        return Path(output_dir) / (f"vlm_{_safe(self.model)}_{_source_tag(self.source, self.per_class)}"
-                                   f"_px{self.max_side}.csv")
-
-
-class Controls:
-    def __init__(self, default_model: str, default_max_side: int):
-        self.model = w.Combobox(value=default_model, options=MODEL_CHOICES,
-                                description="Model", ensure_option=False,
-                                layout=w.Layout(width="420px"))
-        self.source = w.Dropdown(options=list(SOURCES), value="Audit photos (330)",
-                                 description="Images", layout=w.Layout(width="420px"))
-        self.per_class = w.IntSlider(value=50, min=5, max=300, step=5,
-                                     description="N per class", layout=w.Layout(width="420px"))
-        self.max_side = w.Dropdown(options=[448, 640, 896], value=default_max_side,
-                                   description="Max side px")
-        self.limit = w.IntText(value=0, description="Limit (0=all)")
-        self._box = w.VBox([self.model, self.source, self.per_class, self.max_side, self.limit])
-
-    def show(self) -> None:
-        display(self._box)
-
-    def current(self) -> RunConfig:
-        return RunConfig(model=self.model.value.strip(), source=SOURCES[self.source.value],
-                         per_class=self.per_class.value, max_side=self.max_side.value,
-                         limit=self.limit.value or None)
-
-
-# --- MegaDetector notebooks -----------------------------------------------------
-VALIDATION_SOURCES = {
-    "Balanced (N per class)": "val_balanced",
-    "Representative (real class balance, about N total)": "val_representative",
-}
-TEST_SOURCES = {
-    "Audit photos (330)": "audit",
-    "Balanced (N per class)": "test_balanced",
-    "Representative (real class balance, about N total)": "test_representative",
-    "Full grouped test split": "test_full",
-}
-OWN_SOURCES = {
-    "Balanced (N per class)": "own_balanced",
-    "All photos": "own_all",
-}
-DEFAULT_PER_CLASS = 100   # limit per class for now; increase when the results are promising
-SITE_LIST_HELP = "Answer list: only the classes in this photo set"
-UNITS = {"Capture event (all frames)": "capture", "Single photo": "frame"}
-
-
-@dataclass(frozen=True)
-class DetectorRunConfig:
     model: str
-    source: str
-    per_class: int
-    total: int
-    min_per_class: int
-    unit: str
-    detector: str
-    threshold: float
-    crop_side: int
     enhance: bool
-    context: bool
-    max_crops: int
-    allow_blank: bool
     species_hints: bool
     site_list: bool
     limit: int | None
 
+    @property
+    def prefix(self) -> str:
+        return run_prefix(self.dataset, self.pipeline, self.model, self.per_class)
+
+    @property
+    def other_prefix(self) -> str:
+        """The run names of the other pipeline on the same photos."""
+        other = next(p for p in PIPELINES if p != self.pipeline)
+        return run_prefix(self.dataset, other, self.model, self.per_class)
+
     def output_csv(self, output_dir: Path, strategy_name: str) -> Path:
-        tag = _source_tag(self.source, self.per_class, self.total, self.min_per_class)
-        return Path(output_dir) / f"vlm_md_{_safe(self.model)}_{tag}_{self.unit}_{strategy_name}.csv"
-
-    @property
-    def is_own_photos(self) -> bool:
-        return self.source.startswith("own")
-
-    @property
-    def has_b0(self) -> bool:
-        """B0 test predictions exist only for the grouped test split (and the audit)."""
-        return self.source.startswith(("test", "audit"))
+        return Path(output_dir) / f"{self.prefix}{strategy_name}.csv"
 
 
-class DetectorControls:
-    """Control panel for one MegaDetector notebook. `sources` is that notebook's list.
+@dataclass(frozen=True)
+class BaseRunConfig(RunConfig):
+    pipeline: ClassVar[str] = "base"
+    image_side: int = 1024
 
-    Widgets that do not apply to any of the sources are not shown.
-    """
 
-    def __init__(self, default_model: str, sources: Mapping[str, str]):
-        self._sources = dict(sources)
-        wide, style = w.Layout(width="540px"), {"description_width": "130px"}
+@dataclass(frozen=True)
+class DetectorRunConfig(RunConfig):
+    pipeline: ClassVar[str] = "megadetector"
+    detector: str = "MDV5A"
+    threshold: float = 0.1
+    crop_side: int = 672
+    context: bool = True
+    max_crops: int = 2
+    allow_blank: bool = False
+
+
+class _Panel:
+    """The widgets that both panels share."""
+
+    def __init__(self, dataset: str, per_class: int, default_model: str):
+        self._dataset, self._per_class = dataset, per_class
         self.model = w.Combobox(value=default_model, options=MODEL_CHOICES, description="VLM",
-                                ensure_option=False, layout=wide, style=style)
-        self.source = w.Dropdown(options=list(self._sources), description="Images",
-                                 layout=wide, style=style)
-        self.per_class = w.IntSlider(value=DEFAULT_PER_CLASS, min=5, max=1500, step=5,
-                                     description="N per class", layout=wide, style=style)
-        self.total = w.IntSlider(value=500, min=100, max=500, step=50,
-                                 description="N total (representative)", layout=wide, style=style)
-        self.min_per_class = w.IntSlider(value=5, min=0, max=50, step=1,
-                                         description="Min per class (representative)", layout=wide,
-                                         style=style)
-        self.unit = w.Dropdown(options=list(UNITS), description="Unit", layout=wide, style=style)
+                                ensure_option=False, layout=WIDE, style=STYLE)
+        self.enhance = w.Checkbox(value=True, description="Enhance contrast")
+        self.species_hints = w.Checkbox(value=True, description="Species features in the prompt")
+        self.site_list = w.Checkbox(value=True, description=SITE_LIST_HELP)
+        self.limit = w.IntText(value=0, description="Limit (0=all)", style=STYLE)
+
+    def _shared(self) -> dict:
+        return dict(dataset=self._dataset, per_class=self._per_class,
+                    model=self.model.value.strip(), enhance=self.enhance.value,
+                    species_hints=self.species_hints.value, site_list=self.site_list.value,
+                    limit=self.limit.value or None)
+
+    def _show(self, specific: list) -> None:
+        display(w.VBox([self.model, *specific, self.enhance, self.species_hints,
+                        self.site_list, self.limit]))
+
+
+class BaseControls(_Panel):
+    """The base pipeline: one full photo per request, no detector."""
+
+    def __init__(self, dataset: str, per_class: int, default_model: str, default_side: int):
+        super().__init__(dataset, per_class, default_model)
+        sides = sorted({640, 768, 1024, 1280, default_side})
+        self.image_side = w.Dropdown(options=sides, value=default_side,
+                                     description="Image px (long side)", style=STYLE)
+
+    def show(self) -> None:
+        self._show([self.image_side])
+
+    def current(self) -> BaseRunConfig:
+        return BaseRunConfig(**self._shared(), image_side=self.image_side.value)
+
+
+class DetectorControls(_Panel):
+    """The MegaDetector pipeline: MegaDetector finds the animal, the VLM gets crops."""
+
+    def __init__(self, dataset: str, per_class: int, default_model: str):
+        super().__init__(dataset, per_class, default_model)
         self.detector = w.Combobox(value="MDV5A", options=DETECTOR_CHOICES, description="Detector",
-                                   ensure_option=False, layout=wide, style=style)
+                                   ensure_option=False, layout=WIDE, style=STYLE)
         self.threshold = w.FloatSlider(value=0.1, min=0.05, max=0.9, step=0.05,
-                                       description="Detection threshold", layout=wide, style=style,
+                                       description="Detection threshold", layout=WIDE, style=STYLE,
                                        readout_format=".2f")
         self.crop_side = w.Dropdown(options=[448, 672, 896], value=672, description="Crop px",
-                                    style=style)
+                                    style=STYLE)
         self.max_crops = w.IntSlider(value=2, min=1, max=3, description="Crops per sample",
-                                     style=style)
-        self.enhance = w.Checkbox(value=True, description="Enhance contrast")
+                                     style=STYLE)
         self.context = w.Checkbox(value=True, description="Add the full photo with the box")
         self.allow_blank = w.Checkbox(value=False, description="VLM can answer blank (detector error)")
-        self.species_hints = w.Checkbox(value=True, description="Species features in the prompt")
-        self.site_list = w.Checkbox(value=True, description=SITE_LIST_HELP)
-        self.limit = w.IntText(value=0, description="Limit (0=all)", style=style)
-        codes = list(self._sources.values())
-        sample_widgets = (
-            ([self.per_class] if any(c.endswith("balanced") for c in codes) else [])
-            + ([self.total, self.min_per_class] if any(c.endswith("representative") for c in codes) else [])
-            + ([self.unit] if not all(c.startswith("own") for c in codes) else []))
-        self._box = w.VBox([self.model, self.source, *sample_widgets, self.detector,
-                            self.threshold, self.crop_side, self.max_crops, self.enhance,
-                            self.context, self.allow_blank, self.species_hints,
-                            *([self.site_list] if all(c.startswith("own") for c in codes) else []),
-                            self.limit])
 
     def show(self) -> None:
-        display(self._box)
+        self._show([self.detector, self.threshold, self.crop_side, self.max_crops,
+                    self.context, self.allow_blank])
 
     def current(self) -> DetectorRunConfig:
-        source = self._sources[self.source.value]
-        # Own photos have no capture events: each photo is one sample.
-        unit = "frame" if source.startswith("own") else UNITS[self.unit.value]
         return DetectorRunConfig(
-            model=self.model.value.strip(), source=source,
-            per_class=self.per_class.value, total=self.total.value,
-            min_per_class=self.min_per_class.value, unit=unit,
-            detector=self.detector.value.strip(), threshold=round(self.threshold.value, 2),
-            crop_side=self.crop_side.value, enhance=self.enhance.value,
+            **self._shared(), detector=self.detector.value.strip(),
+            threshold=round(self.threshold.value, 2), crop_side=self.crop_side.value,
             context=self.context.value, max_crops=self.max_crops.value,
-            allow_blank=self.allow_blank.value, species_hints=self.species_hints.value,
-            site_list=self.site_list.value and source.startswith("own"),
-            limit=self.limit.value or None)
-
-
-# --- vlm_own_photos_direct.ipynb (no detector) -------------------------------------
-@dataclass(frozen=True)
-class DirectRunConfig:
-    model: str
-    source: str
-    per_class: int
-    image_side: int
-    enhance: bool
-    species_hints: bool
-    site_list: bool
-    limit: int | None
-
-    def output_csv(self, output_dir: Path, strategy_name: str) -> Path:
-        tag = _source_tag(self.source, self.per_class)
-        return Path(output_dir) / f"vlm_direct_{_safe(self.model)}_{tag}_{strategy_name}.csv"
-
-    @property
-    def detector_run_tag(self) -> str:
-        """The name part of the MegaDetector runs on the same photos (for the comparison)."""
-        return f"vlm_md_{_safe(self.model)}_{_source_tag(self.source, self.per_class)}_frame_"
-
-
-class DirectControls:
-    """Control panel for the VLM without a detector (one full photo per request)."""
-
-    def __init__(self, default_model: str, sources: Mapping[str, str] = OWN_SOURCES):
-        self._sources = dict(sources)
-        wide, style = w.Layout(width="540px"), {"description_width": "130px"}
-        self.model = w.Combobox(value=default_model, options=MODEL_CHOICES, description="VLM",
-                                ensure_option=False, layout=wide, style=style)
-        self.source = w.Dropdown(options=list(self._sources), description="Images",
-                                 layout=wide, style=style)
-        self.per_class = w.IntSlider(value=DEFAULT_PER_CLASS, min=5, max=1500, step=5,
-                                     description="N per class", layout=wide, style=style)
-        self.image_side = w.Dropdown(options=[768, 1024, 1280], value=1024,
-                                     description="Image px (long side)", style=style)
-        self.enhance = w.Checkbox(value=True, description="Enhance contrast")
-        self.species_hints = w.Checkbox(value=True, description="Species features in the prompt")
-        self.site_list = w.Checkbox(value=True, description=SITE_LIST_HELP)
-        self.limit = w.IntText(value=0, description="Limit (0=all)", style=style)
-        self._box = w.VBox([self.model, self.source, self.per_class, self.image_side,
-                            self.enhance, self.species_hints, self.site_list, self.limit])
-
-    def show(self) -> None:
-        display(self._box)
-
-    def current(self) -> DirectRunConfig:
-        return DirectRunConfig(
-            model=self.model.value.strip(), source=self._sources[self.source.value],
-            per_class=self.per_class.value, image_side=self.image_side.value,
-            enhance=self.enhance.value, species_hints=self.species_hints.value,
-            site_list=self.site_list.value, limit=self.limit.value or None)
+            allow_blank=self.allow_blank.value)

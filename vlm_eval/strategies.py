@@ -4,17 +4,11 @@ A strategy returns a ModelInput (send this to the model) or a Decision (the
 answer is known without the model, for example "blank" when the detector
 found no animal).
 
-- OriginalFrameStrategy: the first run (vlm_zero_shot.ipynb): one photo, the
-                   original prompt, no enlargement. Keep it unchanged, so the
-                   first results can be reproduced.
-- DetectorCropStrategy (detector_strategy.py): the MegaDetector pipeline.
-- FrameStrategy:   one enlarged, enhanced photo per request.
-- CaptureStrategy: all photos of one capture event per request, plus an
-                   optional enlarged "motion zoom". The dataset label belongs
-                   to the capture event, so this unit matches the label.
+- FrameStrategy:        the base pipeline: one full photo per request, no detector.
+- DetectorCropStrategy: the MegaDetector pipeline (detector_strategy.py).
 
-The runner depends only on the InputStrategy protocol, so a new strategy (for
-example a detector crop) needs no change in the runner or the scoring.
+The runner depends only on the InputStrategy protocol, so a new strategy needs
+no change in the runner or the scoring.
 """
 
 from __future__ import annotations
@@ -26,7 +20,7 @@ from typing import Protocol
 import pandas as pd
 from PIL import Image
 
-from . import images, motion, prompting
+from . import images, prompting
 from .classes import HINTS_VERSION, ClassCatalog
 
 
@@ -51,20 +45,6 @@ class InputStrategy(Protocol):
     name: str
 
     def build(self, row: pd.Series, catalog: ClassCatalog) -> ModelInput | Decision: ...
-
-
-@dataclass(frozen=True)
-class OriginalFrameStrategy:
-    """Exactly the input of the first run: one photo, made smaller only if larger than max_side."""
-    max_side: int = 640
-
-    @property
-    def name(self) -> str:
-        return f"px{self.max_side}"
-
-    def build(self, row: pd.Series, catalog: ClassCatalog) -> ModelInput:
-        img = images.thumbnail(images.load_rgb(Path(row["paths"][0])), self.max_side)
-        return ModelInput(prompting.original_frame_prompt(catalog), [img], jpeg_quality=90)
 
 
 @dataclass(frozen=True)
@@ -95,38 +75,3 @@ class FrameStrategy:
         prompt = prompting.frame_prompt(catalog, field_marks=self.species_hints,
                                         exclude=self.excluded_codes(catalog))
         return ModelInput(prompt, [img])
-
-
-@dataclass(frozen=True)
-class CaptureStrategy:
-    side: int
-    enhanced: bool
-    zoom: bool
-    max_frames: int = 3
-
-    @property
-    def name(self) -> str:
-        return (f"capture_px{self.side}{'_enh' if self.enhanced else ''}"
-                f"{'_zoom' if self.zoom else ''}")
-
-    def build(self, row: pd.Series, catalog: ClassCatalog) -> ModelInput:
-        originals = [images.load_rgb(Path(p)) for p in row["paths"][: self.max_frames]]
-        frames = [images.prepare(img, self.side, self.enhanced) for img in originals]
-        zoom = self._zoom(originals) if self.zoom else None
-        prompt = prompting.capture_prompt(catalog, len(frames), has_zoom=zoom is not None)
-        return ModelInput(prompt, frames + ([zoom] if zoom is not None else []))
-
-    def _zoom(self, originals: list[Image.Image]) -> Image.Image | None:
-        found = motion.find_motion(originals)
-        if found is None:
-            return None
-        crop = originals[found.frame].crop(found.box)
-        return images.prepare(crop, self.side, self.enhanced)
-
-
-def make_strategy(unit: str, side: int, enhanced: bool, zoom: bool) -> InputStrategy:
-    if unit == "frame":
-        return FrameStrategy(side, enhanced)
-    if unit == "capture":
-        return CaptureStrategy(side, enhanced, zoom)
-    raise ValueError(f"Unknown unit: {unit}")

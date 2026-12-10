@@ -15,7 +15,7 @@ import numpy as np
 import pandas as pd
 
 from .classes import ClassCatalog
-from .prompting import INVALID
+from .prompting import CONFIDENCE_LEVELS, INVALID
 from .runner import ERROR
 
 
@@ -48,14 +48,23 @@ def summarize(res: pd.DataFrame, catalog: ClassCatalog, metrics: ModuleType) -> 
         "recall_uncommon": metrics.group_recall(y_true, y_pred, catalog.ids(catalog.uncommon)),
         "invalid_rate": float((res["pred_label"] == INVALID).mean()),
         "error_rate": float((res["pred_label"] == ERROR).mean()),
-        "low_confidence_rate": float((res["confidence"] == "low").mean()),
-        # The model's "high" answers only (detector decisions have no confidence):
-        "high_confidence_share": float((res["confidence"] == "high").mean()),
-        "accuracy_high_confidence": _accuracy(res[res["confidence"] == "high"]),
-        "accuracy_low_confidence": _accuracy(res[res["confidence"] == "low"]),
+        **_confidence_metrics(res),
         "mean_seconds_per_image": float(res["seconds"].mean()),
     }
     return pd.DataFrame({"metric": list(rows), "value": list(rows.values())})
+
+
+def _confidence_metrics(res: pd.DataFrame) -> dict[str, float]:
+    """Share and accuracy of the model's answers at each confidence level.
+
+    Detector decisions have no confidence, so the shares can add up to less than 1.
+    """
+    out = {}
+    for level in CONFIDENCE_LEVELS:
+        at_level = res["confidence"] == level
+        out[f"{level}_confidence_share"] = float(at_level.mean())
+        out[f"accuracy_{level}_confidence"] = _accuracy(res[at_level])
+    return out
 
 
 def _accuracy(res: pd.DataFrame) -> float:
@@ -89,36 +98,17 @@ def per_class(res: pd.DataFrame, catalog: ClassCatalog, metrics: ModuleType) -> 
 
 
 def compare_with_b0(res: pd.DataFrame, predictions_dir: Path, runs_glob: str,
-                    catalog: ClassCatalog, metrics: ModuleType, unit: str = "frame") -> pd.DataFrame:
-    """VLM vs. each B0 seed, scored on exactly the same photos or capture events.
-
-    For the capture unit, the B0 answer for a capture is the class with the
-    largest sum of top-3 probabilities over the capture's frames.
-    """
+                    catalog: ClassCatalog, metrics: ModuleType) -> pd.DataFrame:
+    """VLM vs. each B0 seed, scored on exactly the same photos (lowres dataset only)."""
     ids = set(res["image_id"])
     rows = []
     for csv_path in sorted(Path(predictions_dir).glob(runs_glob)):
         b0 = pd.read_csv(csv_path, dtype={"image_id": str, "capture_id": str})
-        if unit == "capture":
-            b0 = b0_per_capture(b0[b0["capture_id"].isin(ids)])
-        else:
-            b0 = b0[b0["image_id"].isin(ids)]
+        b0 = b0[b0["image_id"].isin(ids)]
         rows.append(_score_row(csv_path.stem, b0["label"], b0["pred_label"], catalog, metrics))
     rows.append(_score_row(f"VLM {res['model'].iloc[0]}", res["label"], res["pred_label"],
                            catalog, metrics))
     return pd.DataFrame(rows)
-
-
-def b0_per_capture(b0: pd.DataFrame) -> pd.DataFrame:
-    """One B0 prediction per capture event from its frame predictions."""
-    long = pd.concat([
-        b0[["capture_id", f"top{k}_label", f"top{k}_prob"]].set_axis(["capture_id", "cls", "prob"], axis=1)
-        for k in (1, 2, 3)
-    ])
-    best = long.groupby(["capture_id", "cls"])["prob"].sum().reset_index()
-    best = best.sort_values("prob", ascending=False).drop_duplicates("capture_id")
-    labels = b0.drop_duplicates("capture_id")[["capture_id", "label"]]
-    return labels.merge(best.rename(columns={"cls": "pred_label"}), on="capture_id")
 
 
 def _score_row(name, labels, preds, catalog, metrics) -> dict:
@@ -127,39 +117,6 @@ def _score_row(name, labels, preds, catalog, metrics) -> dict:
     return {"model": name, "images": len(y_true),
             "macro_f1": metrics.macro_f1(y_true, y_pred),
             "accuracy": metrics.accuracy(y_true, y_pred)}
-
-
-def load_human_labels(audit_dir: Path) -> pd.DataFrame:
-    """Filled-in rows of results/audit/audit_<student>.csv (empty if none yet)."""
-    frames = []
-    for path in sorted(Path(audit_dir).glob("audit_*.csv")):
-        if path.name == "audit_template.csv":
-            continue
-        df = pd.read_csv(path, dtype=str, keep_default_na=False)
-        df = df[df["your_label"].str.strip() != ""]
-        frames.append(df.assign(student=path.stem.removeprefix("audit_")))
-    if not frames:
-        return pd.DataFrame(columns=["image_id", "student", "your_label"])
-    return pd.concat(frames, ignore_index=True)
-
-
-def compare_with_humans(res: pd.DataFrame, humans: pd.DataFrame) -> pd.DataFrame:
-    """Agreement rates on the audited photos, one row per student."""
-    if humans.empty:
-        return pd.DataFrame()
-    merged = humans.merge(res[["image_id", "label", "pred_label"]], on="image_id", how="inner")
-    human = merged["your_label"].str.strip().str.lower()
-    merged = merged.assign(
-        human_eq_dataset=human == merged["label"].str.lower(),
-        vlm_eq_dataset=merged["pred_label"].str.lower() == merged["label"].str.lower(),
-        vlm_eq_human=merged["pred_label"].str.lower() == human,
-        human_unknown=human == "unknown",
-    )
-    known = merged[~merged["human_unknown"]]
-    out = known.groupby("student")[["human_eq_dataset", "vlm_eq_dataset", "vlm_eq_human"]].mean()
-    out.insert(0, "photos", known.groupby("student").size())
-    out.loc["ALL"] = [len(known), *known[["human_eq_dataset", "vlm_eq_dataset", "vlm_eq_human"]].mean()]
-    return out.reset_index()
 
 
 # --- MegaDetector pipeline ---------------------------------------------------
@@ -204,3 +161,15 @@ def pipeline_breakdown(res: pd.DataFrame) -> pd.DataFrame:
     out = pd.DataFrame({"case": list(groups), "samples": [int(m.sum()) for m in groups.values()]})
     out["share"] = out["samples"] / max(len(res), 1)
     return out
+
+
+# --- all runs ------------------------------------------------------------------
+def summary_table(output_dir: Path, prefixes: dict[str, str]) -> pd.DataFrame:
+    """One row per saved run summary. prefixes: {display name: run-name prefix}."""
+    rows = []
+    for name, prefix in prefixes.items():
+        for path in sorted(Path(output_dir).glob(f"{prefix}*_summary.csv")):
+            values = pd.read_csv(path).set_index("metric")["value"]
+            rows.append({"evaluation": name, "run": path.stem.removesuffix("_summary"),
+                         **values.to_dict()})
+    return pd.DataFrame(rows)

@@ -1,0 +1,6 @@
+case,samples,share
+"blank, detector said blank (correct)",85,0.0628
+"animal, detector missed it (wrong)",193,0.1425
+"blank, detector found an 'animal' (VLM answered)",15,0.0111
+"animal, VLM species correct",526,0.3885
+"animal, VLM species wrong",535,0.3951

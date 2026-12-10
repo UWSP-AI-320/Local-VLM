@@ -1,0 +1,17 @@
+metric,value
+images,229.0000
+macro_f1,0.8035
+accuracy,0.8559
+macro_f1_day,0.8831
+macro_f1_night,0.7932
+recall_common,0.8729
+recall_uncommon,0.9524
+invalid_rate,0.0000
+error_rate,0.0000
+high_confidence_share,0.4279
+accuracy_high_confidence,0.9898
+medium_confidence_share,0.2664
+accuracy_medium_confidence,0.8361
+low_confidence_share,0.0000
+accuracy_low_confidence,
+mean_seconds_per_image,0.9763

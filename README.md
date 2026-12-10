@@ -1,33 +1,39 @@
 # Local VLM test: zero-shot Snapshot Wisconsin
 
 This project uses a local vision-language model (VLM, default: Qwen3.5 9B) to classify
-Snapshot Wisconsin trail-camera photos into the 15 classes of the CNN project. There is
+trail-camera photos into the 15 classes of the Snapshot Wisconsin CNN project. There is
 no training (zero-shot). The model runs in [Ollama](https://ollama.com) on the laptop GPU.
 Jupyter notebooks are the user interface.
 
 The results are a **reference point** for the CNN paper. They are not a primary model,
 because the project rule says that primary models are trained from scratch.
 
-## The notebooks
+## The four evaluations
 
-| Notebook | What it does |
-| --- | --- |
-| `notebooks/vlm_zero_shot.ipynb` | **The first run.** One photo per request, the original prompt, no enlargement. It gives the same requests as the first run, so it reproduces `results/vlm_qwen3.5-9b_audit_px640.csv`. |
-| `notebooks/vlm_md_validation.ipynb` | **MegaDetector + VLM on the Snapshot Wisconsin validation split.** Use it to select the threshold and the settings. |
-| `notebooks/vlm_md_test.ipynb` | **MegaDetector + VLM on the Snapshot Wisconsin grouped test split** (audit photos, balanced, representative or full). Final results, with the B0 and audit comparisons. |
-| `notebooks/vlm_md_own_photos.ipynb` | **MegaDetector + VLM on your own full-resolution photos** (`combinedFiltered`), which no pretrained model has seen. |
-| `notebooks/vlm_own_photos_direct.ipynb` | **VLM without a detector on your own photos**: the VLM gets each full photo. It compares itself with the MegaDetector runs on the same photos. |
+There are two datasets and two pipelines. Each combination has one notebook:
 
-In the three MegaDetector notebooks, MegaDetector finds the animal boxes. No animal box →
-"blank" without the VLM. Animal box → the VLM gets the full photo with the box and enlarged
-crops, and chooses the species. The notebooks share the code, the detection cache and the
-results folder. `make_md_nbs.py` makes the three MegaDetector notebooks and
-`vlm_own_photos_direct.ipynb`: to change a step, change it there and run
-`python make_md_nbs.py notebooks`.
+| Notebook | Dataset | Pipeline |
+| --- | --- | --- |
+| `notebooks/lowres_base.ipynb` | Low resolution: Snapshot Wisconsin grouped test split (329 x 329 px) | Base model: the VLM gets the full photo |
+| `notebooks/lowres_megadetector.ipynb` | Low resolution | MegaDetector + VLM: the VLM gets crops of the animal |
+| `notebooks/highres_base.ipynb` | High resolution: own photos (`combinedFiltered`, 1280 x 720 up to 4608 x 2592 px) | Base model |
+| `notebooks/highres_megadetector.ipynb` | High resolution | MegaDetector + VLM |
 
-**Samples per class:** the default is 100 per class (the "Balanced" sources), to test ideas
-quickly. A class with fewer images keeps all of them. When the results are promising,
-increase "N per class" or select "All photos" / "Full grouped test split".
+**Photos per class:** each notebook uses at most **50 photos per class**, selected at random
+with a fixed seed (`settings.per_class` and `settings.seed` in `vlm_eval/config.py`). A class
+with fewer photos keeps all of them. The two notebooks of a dataset thus use the same photos:
+
+| Dataset | Photos | Classes with fewer than 50 photos (all are used) |
+| --- | --- | --- |
+| Low resolution | 750 (15 classes x 50) | none |
+| High resolution | 229 | BEAR 21, TURKEY 7, COYOTE 1 |
+
+The last sections of each notebook compare the two pipelines on the same photos and show the
+four evaluations in one table. `scripts/compare_evaluations.py` writes this comparison to
+`results/comparison_<model>_n50.csv` and `.md`.
+
+`make_notebooks.py` makes the four notebooks. To change a step, change it there and run
+`python make_notebooks.py notebooks`.
 
 ## What the project uses from the CNN repository
 
@@ -36,10 +42,8 @@ The project reads these files and does not change them:
 | File | Use |
 | --- | --- |
 | `configs/classes.json` | The 15 class codes, common and uncommon |
-| `results/predictions/B0_baseline_grouped_s42.csv` | Label, day/night and common/uncommon for each grouped test image |
+| `results/predictions/B0_baseline_grouped_s42.csv` | Label, day/night and common/uncommon for each grouped test image (low-resolution dataset) |
 | `results/predictions/B0_baseline_grouped_s*.csv` | B0 scores on the same images |
-| `results/audit/audit_template.csv` and `audit_<name>.csv` | The 330 audit photos and the team labels |
-| `splits/grouped.csv` | The validation images (`vlm_md_validation.ipynb`) |
 | `src/metrics.py` | The shared metrics module (same metric definitions as B0) |
 
 The project also reads the original JPEGs in `snapshot_wisconsin/all/<CLASS>/`.
@@ -87,7 +91,7 @@ python -m ipykernel install --user --name local-llm-test --display-name "Python 
 If PowerShell does not let the activation script run, use
 `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`, then activate again.
 
-### 4. Install MegaDetector (only for the `vlm_md_*.ipynb` notebooks)
+### 4. Install MegaDetector (only for the `*_megadetector.ipynb` notebooks)
 
 MegaDetector uses PyTorch. Install the CUDA build of PyTorch **first** (the same build
 as the CNN project, see its `docs/pipeline.md`), then MegaDetector. If you install
@@ -102,7 +106,7 @@ python -c "import torch; print('CUDA available:', torch.cuda.is_available())"
 ```
 
 The last command must print `CUDA available: True`. The MegaDetector notebooks also
-prints the device that MegaDetector uses. The model weights (approximately 280 MB)
+print the device that MegaDetector uses. The model weights (approximately 280 MB)
 download automatically the first time.
 
 ### 5. Keep the images on the laptop (OneDrive)
@@ -130,93 +134,108 @@ right-click `OneDrive - UWSP\snapshot_wisconsin` and select **Always keep on thi
 If a run stops, run the "Run" cell again. The notebook continues from the last sample.
 For a long run, set Windows to **not sleep** when the laptop is connected to power.
 
-## The MegaDetector notebooks
+## Run all four notebooks
 
-### Steps in each notebook
+To run the four notebooks without a browser, and then write the comparison:
 
-1. **Select the images** (the sources of that notebook) and the unit:
-   - *Capture event* (default): all frames of one camera trigger are one sample. The
-     dataset label belongs to the capture event, and the animal is often visible in
-     only one frame.
-   - *Single photo*: the CNN unit and the audit unit. The own photos always use this unit.
-2. **Run MegaDetector** on all frames. The notebook first asks Ollama to free the GPU,
-   because the 8 GB GPU cannot hold both models. The boxes are saved in
+```powershell
+cd C:\Users\naedr\git\Local-LLM-Test
+.\run_all_notebooks.cmd
+```
+
+The executed copies go to `notebooks/executed/`, and the progress goes to
+`notebooks/executed/run_log.txt`. To run only some notebooks, give their names, for example
+`.\run_all_notebooks.cmd highres_base highres_megadetector`. A run continues from the last
+saved answer, so you can start it again after a stop.
+
+## The MegaDetector pipeline
+
+1. **MegaDetector** finds the animal boxes in each photo. The notebook first asks Ollama to free
+   the GPU, because the 8 GB GPU cannot hold both models. The boxes are saved in
    `results/detections/<detector>.csv`, with all boxes at a confidence of 0.05 or more.
-3. **Choose the threshold** with the table (in the validation notebook). This needs no VLM,
-   so it is fast.
-4. **Look at what the VLM gets** (section 5): the frames with the boxes (red: used,
-   yellow: below the threshold), the full photo with the box, and the crops.
-5. **Run the VLM** only on the samples with an animal box.
-6. **Scores**, with a breakdown: blank found by the detector, animal missed by the
-   detector, and correct or wrong species from the VLM.
+2. **No animal box** at or above the threshold: the answer is "blank", without the VLM.
+3. **Animal box**: the VLM gets the full photo with the box and enlarged crops, and chooses the
+   species.
+4. **Scores**, with a breakdown: blank found by the detector, animal missed by the detector,
+   and correct or wrong species from the VLM.
 
-### Image sources
-
-| Notebook: source | What it is |
-| --- | --- |
-| Validation or test: balanced | N capture events per class: every class counts the same (macro-F1). |
-| Validation or test: representative | About N capture events with the class balance of the full dataset (46% deer, 32% blank, 8% squirrels, ... 0.2% bobcat), but at least "Min per class" of each class. Accuracy on this sample is close to what you get on new camera data. The CNN pipeline capped deer at 5,000 images, so each split has only about 250 deer capture events. Thus, N is at most 500. |
-| Test: audit photos | The 330 photos of the team label audit. With the *Single photo* unit, the notebook compares the answers with the team labels. |
-| Test: full grouped test split | All 7,704 test photos. |
-| Own photos: balanced (default, 100 per class) or all | Full-resolution photos in `settings.own_images_root` (`snapshot_wisconsin/combinedFiltered`). They are not on the internet, so no pretrained model has seen them. Each photo is one sample. Folder names are matched without case (`BLANK` = `blank`); folders that are not a project class (HUMAN, OTHERBIRD, PSSM, SKUNKSTRIPED) are left out. The labels can contain errors: check `..._wrong.csv`. |
-
-"Min per class" changes the balance a little: with N = 500 and a minimum of 5, the 7
-uncommon classes get 5 samples each, not 1-2. Set it to 0 for the exact real balance.
+The threshold table in each MegaDetector notebook shows, without the VLM, how the detector
+separates blank photos from animal photos at each threshold.
 
 ### Settings (control panel)
 
 | Setting | Default | Why |
 | --- | --- | --- |
-| Detector | MDV5A | MegaDetector v5a. You can also type `MDV5B` or an `MDV1000-…` model (for example `MDV1000-REDWOOD`). |
-| Detection threshold | 0.10 | Lower: fewer missed animals, but more false boxes go to the VLM. On the first validation run (300 capture events), no blank capture had an animal box above 0.073, so 0.10 kept all blanks and found 84% of the animals (0.20: 79%). Check it with the table in section 4. |
+| VLM | qwen3.5:9b | You can also type another Ollama model. |
+| Image px (base pipeline) | 640 low res, 1024 high res | The full photo is resized to this size on the long side. |
+| Detector | MDV5A | MegaDetector v5a. You can also type `MDV5B` or an `MDV1000-…` model. |
+| Detection threshold | 0.10 | Lower: fewer missed animals, but more false boxes go to the VLM. On the first validation run, no blank capture had an animal box above 0.073, so 0.10 kept all blanks. |
 | Crop px | 672 | The crops are enlarged to this size. |
-| Crops per sample | 2 | The best box of each frame first. |
+| Crops per sample | 2 | The best boxes first. |
 | Enhance contrast | On | Makes dark, foggy and washed-out infrared photos clearer. |
-| Add the full photo with the box | On | Gives the VLM the size and the place of the animal (at 448 px, because it needs less detail than the crops). |
-| VLM can answer blank | Off | On: the VLM can reject a false box (a log, leaves). Off: the VLM must choose a species. Compare both on validation. |
-| Answer list: only the classes in this photo set | On | Own photos only. The VLM can answer only the classes that occur in the photo set, like a species list of a camera site. Without it, the VLM can also answer classes that do not occur there. On the first run of all own photos, the VLM's wrong guesses were mostly such classes (bobcat, snowshoe hare, elk). File names end with `_site`. |
-| Species features in the prompt | On | Adds short identification features to each class (for example: porcupine quills, bobcat short tail, gray-fox black tail stripe). On the first validation run, the VLM confused porcupine with bobcat and bear, elk with deer, gray fox with coyote, and cottontail with snowshoe hare. The text is in `classes.FIELD_MARKS`. Version 2 adds night features (a deer close to the camera can look almost white; the raccoon mask and tail rings) and says when *not* to choose bobcat or snowshoe hare. File names end with `_hints2`. If you change the text, increase `classes.HINTS_VERSION`, so that a new run does not resume a run with the old text. |
+| Add the full photo with the box | On | Gives the VLM the size and the place of the animal (at 448 px). |
+| VLM can answer blank | Off | On: the VLM can reject a false box (a log, leaves). Off: the VLM must choose a species. |
+| Answer list: only the classes in this photo set | On | The VLM can answer only the classes that occur in the selected photos, like a species list of a camera site. On the low-resolution dataset all 15 classes occur, so the list does not change. File names end with `_site`. |
+| Species features in the prompt | On | Adds short identification features to each class (text in `classes.FIELD_MARKS`). File names end with `_hints2`. If you change the text, increase `classes.HINTS_VERSION`, so that a new run does not resume a run with the old text. |
 
-### Tune on validation, report on test
-
-The audit photos and the test images are test data. Do not select settings with them.
-
-1. In `vlm_md_validation.ipynb`, run **Balanced** (20 per class = 300 capture events) and
-   **Representative**. Choose the threshold with the table, then compare VLM settings. The
-   last section ("Compare all runs") shows the runs of all notebooks in one table.
-2. Set the same settings in `vlm_md_test.ipynb` and run each test source once. The notebook
-   compares the result with B0 on the same samples. For the capture unit, B0 also gets one
-   answer per capture event (the largest sum of its top-3 probabilities over the frames).
-3. Set the same settings in `vlm_md_own_photos.ipynb` and run it.
-
-The first validation run makes a list of all image files of the 15 class folders
-(`results/cache/class_index.csv`). This can take a minute or two.
+Use the same settings in all four notebooks, so that the comparison is fair.
 
 ### Check that the models are on the GPU
 
-- MegaDetector: section 3 prints `MegaDetector runs on: GPU (...)`. If it prints `CPU`,
+- MegaDetector: the notebook prints `MegaDetector runs on: GPU (...)`. If it prints `CPU`,
   install the CUDA build of PyTorch (setup step 4).
 - Ollama: after the smoke test, run `ollama ps` in PowerShell. The `PROCESSOR` column
   must show `100% GPU`. If it does not, close other GPU applications, select
   `qwen3.5:4b`, or select a smaller crop size (448).
 
+## Review the labels of the high-resolution photos
+
+The labels of the own photos can contain errors. The review window shows each photo of
+`combinedFiltered`, one at a time, with its folder. Start it with a double-click on
+`review_photos.cmd`, or in PowerShell:
+
+```powershell
+cd C:\Users\naedr\git\Local-LLM-Test
+.\.venv\Scripts\Activate.ps1
+python -m photo_review
+```
+
+| Button | Key | What it does |
+| --- | --- | --- |
+| Confirm | Enter or C | The photo is in the correct folder. |
+| Needs change | N | Shows the class folders. Press the key of the correct folder (or click it): the photo moves into that folder. "New folder..." makes a new class folder. Esc cancels. |
+| Skip | S | Shows the photo again the next time that you start the window. |
+| Undo | U or Ctrl+Z | Cancels the latest decision. A moved photo goes back to its old folder. |
+
+- "Folder" at the top shows only the photos of one folder.
+- Each decision is saved at once in `combinedFiltered/review_log.csv`. If you close the window,
+  the next start continues with the first photo that has no decision.
+- The window never overwrites a file. If the target folder has a file with the same name,
+  it shows an error and the photo stays.
+- Do the review before you run the high-resolution notebooks. A moved photo gets a new
+  `image_id` (folder/file name), so earlier runs do not include its new label.
+
 ## Output files
 
-All files go to `results/`.
+All files go to `results/`. A run name is
+`<dataset>_<pipeline>_<model>_n<per class>_<settings>`, for example
+`highres_megadetector_qwen3.5-9b_n50_mdv5a_t0.10_crop672_enh_ctx448_x2_hints2_site`.
 
 | File | Content |
 | --- | --- |
-| `vlm_<model>_<images>_px640.csv` | First-run notebook: one row per photo |
-| `vlm_md_<model>_<images>_<unit>_<settings>.csv` | MegaDetector notebooks: one row per sample, with `decided_by` (detector or model) |
-| `..._summary.csv` | Macro-F1, accuracy, day/night macro-F1, common/uncommon recall, invalid rate, speed, and `accuracy_high_confidence` / `high_confidence_share` / `accuracy_low_confidence` (the model's own confidence: on the first own-photo run, "high" answers were 93% correct and "low" answers 1%) |
-| `..._per_class.csv` | Precision, recall and F1 per class |
-| `..._confusion.csv` / `.png` | Confusion matrix (counts in the CSV; row % in the figure, in the same style as the CNN project's `figures/fig2_confusion_b0.png`). For the own photos, the matrix has only the classes in the photo set, and a separate column group for the other answers. |
-| `..._vs_detector.csv`, `..._vs_detector_per_class.csv` | `vlm_own_photos_direct.ipynb`: the run without a detector and the MegaDetector runs on the same photos |
-| `..._breakdown.csv` | MegaDetector notebooks: where the errors come from |
-| `..._vs_b0.csv` | VLM and each B0 seed on the same samples |
-| `..._vs_humans.csv` | Agreement with the team audit labels (single-photo unit, when filled in) |
-| `..._wrong.csv` | MegaDetector notebooks: each wrong answer with its image files, to check the label by eye |
+| `<run>.csv` | One row per photo, with `decided_by` (detector or model) |
+| `<run>_summary.csv` | Macro-F1, accuracy, day/night macro-F1, common/uncommon recall, invalid rate, speed, and the share and accuracy of the model's "high", "medium" and "low" confidence answers |
+| `<run>_per_class.csv` | Precision, recall and F1 per class |
+| `<run>_confusion.csv` / `.png` | Confusion matrix (counts in the CSV; row % in the figure, in the same style as the CNN project's `figures/fig2_confusion_b0.png`) |
+| `<run>_breakdown.csv` | MegaDetector pipeline: where the errors come from |
+| `<run>_vs_pipeline.csv`, `_vs_pipeline_per_class.csv` | This run and the other pipeline on the same photos |
+| `<run>_vs_b0.csv` | Low-resolution dataset: VLM and each B0 seed on the same photos |
+| `<run>_wrong.csv` | Each wrong answer with its image file, to check the label by eye |
+| `comparison_<model>_n50.csv` / `_per_class_f1.csv` / `.md` | The four evaluations in one table (`scripts/compare_evaluations.py`) |
+| `slides/*.png` | Confusion matrices in slide size, 300 dpi, text 14 pt or larger (`scripts/export_slide_heatmaps.py`) |
 | `detections/<detector>.csv` | MegaDetector boxes for each image file |
+
+Files from earlier experiments (names that start with `vlm_`) are not used by the notebooks.
 
 Do not copy these files into `results/audit/` of the CNN repository.
 `scripts/evaluate.py` reads every `audit_*.csv` file in that folder as a student.
@@ -227,28 +246,38 @@ Each module has one responsibility. The notebooks only connect them.
 
 ```text
 vlm_eval/
-  config.py             Settings: paths and model values (no logic)
+  config.py             Settings: paths, model values and the sample size (no logic)
   classes.py            Class codes and readable names
-  samples.py            Which samples to classify (test, audit, validation), and their files
+  samples.py            The two datasets and the photos to classify (50 per class)
   images.py             Load, resize, enhance, crop and encode images
   prompting.py          Prompts, JSON answer schema, answer parser
-  strategies.py         What to send for one sample (first-run strategy and others)
+  strategies.py         Base pipeline: what to send for one photo (FrameStrategy)
   detection.py          MegaDetector and the detection cache
   detector_strategy.py  MegaDetector pipeline: "blank", or crops for the VLM
-  motion.py             Changed area between frames (used by CaptureStrategy only)
   clients.py            Ollama connection (VisionClassifier protocol)
   runner.py             Resumable classification loop
-  scoring.py            Metrics (shared module), B0, human and detector comparisons
+  scoring.py            Metrics (shared module), B0 and run comparisons
   confusion.py          ConfusionMatrixFactory: confusion matrices in the CNN Figure 2 style
+  slide_heatmaps.py     The same matrices in slide size, with large text
   plots.py              Image galleries
-  ui.py                 Notebook control panels
+  ui.py                 Notebook control panels and run names
 notebooks/
-  vlm_zero_shot.ipynb
-  vlm_md_validation.ipynb
-  vlm_md_test.ipynb
-  vlm_md_own_photos.ipynb
-  vlm_own_photos_direct.ipynb
-make_md_nbs.py          Makes the vlm_md_*.ipynb notebooks and vlm_own_photos_direct.ipynb
+  lowres_base.ipynb
+  lowres_megadetector.ipynb
+  highres_base.ipynb
+  highres_megadetector.ipynb
+scripts/
+  run_notebooks.py        Runs the four notebooks, then the comparison
+  compare_evaluations.py  Writes the comparison of the four evaluations
+  export_slide_heatmaps.py  Writes the slide-size confusion matrices
+photo_review/
+  store.py              The photos in the class folders, and the move to another folder
+  log.py                The saved decisions (review_log.csv)
+  session.py            Which photo is next, and what each button does (no window)
+  app.py                The review window (tkinter)
+make_notebooks.py       Makes the four notebooks
+run_all_notebooks.cmd   Starts scripts/run_notebooks.py from Windows
+review_photos.cmd       Starts the photo review window
 ```
 
 The runner depends on two protocols:
@@ -262,12 +291,12 @@ The runner depends on two protocols:
 `detection.Detector` (`detect(path)`) is a third protocol: to try another detector,
 add one class in `detection.py`.
 
-`FrameStrategy` (one full photo per request) is used by `vlm_own_photos_direct.ipynb`.
-`CaptureStrategy` and `motion.py` are from the motion-zoom experiment; no notebook uses them now.
-
 ### How the model answers
 
 The request sends a JSON schema that lists the permitted class codes. Ollama uses this
 schema to limit the output, so the model can only answer with a valid code. In the
-MegaDetector notebooks, "blank" is not in the list unless "VLM can answer blank" is on.
+MegaDetector pipeline, "blank" is not in the list unless "VLM can answer blank" is on.
+The model also gives its confidence: "high" (the features are clear), "medium" (the class
+is probable, but some features are unclear) or "low" (a guess). The prompt gives these
+definitions (`prompting.CONFIDENCE_RULES`).
 Temperature is 0, so the same input gives the same answer.

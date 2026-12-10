@@ -1,0 +1,8 @@
+class,megadetector (this notebook),highres_base_qwen3.5-9b_n50_frame_px1024_enh_hints2_site
+DEER,0.9375,0.9485
+SQUIRRELSANDCHIPMUNKS,0.7059,0.4857
+RACCOON,0.9485,0.7561
+TURKEY,0.8571,1.0000
+COYOTE,0.4000,1.0000
+blank,0.8000,0.6623
+BEAR,0.9756,0.9524

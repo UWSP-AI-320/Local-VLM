@@ -13,7 +13,7 @@ from dataclasses import dataclass
 
 from .classes import ClassCatalog
 
-CONFIDENCE_LEVELS = ("high", "low")
+CONFIDENCE_LEVELS = ("high", "medium", "low")
 INVALID = "invalid"
 
 SYSTEM_PROMPT = (
@@ -30,19 +30,12 @@ SEARCH_RULES = (
 )
 
 
-def original_frame_prompt(catalog: ClassCatalog) -> str:
-    """The prompt of the first run (vlm_zero_shot.ipynb). Do not change it."""
-    options = "\n".join(f"- {code}: {catalog.display_name(code)}" for code in catalog.codes)
-    return (
-        "Classify this trail-camera photo. Choose exactly one code from this list:\n"
-        f"{options}\n\n"
-        "Rules:\n"
-        "- Night photos are infrared and grayscale. Bright eyes can show the animal.\n"
-        "- The animal can be small, far away, blurred, or only partly in the frame.\n"
-        "- If you see more than one species, choose the main animal.\n"
-        "- Choose blank only if you see no animal.\n\n"
-        'Reply as JSON: {"label": "<code>", "confidence": "high" or "low"}'
-    )
+CONFIDENCE_RULES = (
+    "Confidence:\n"
+    "- high: you see the identification features clearly and you are sure.\n"
+    "- medium: the class is probable, but some features are unclear or hidden.\n"
+    "- low: you cannot see the features; the answer is a guess."
+)
 
 
 def build_prompt(catalog: ClassCatalog, intro: str, blank_rule: str, extra_rules: str = "",
@@ -56,7 +49,8 @@ def build_prompt(catalog: ClassCatalog, intro: str, blank_rule: str, extra_rules
     return (
         f"{intro}\n\nChoose exactly one code from this list:\n{options}\n\n"
         f"Rules:\n{rules}\n\n"
-        'Reply as JSON: {"label": "<code>", "confidence": "high" or "low"}'
+        f"{CONFIDENCE_RULES}\n\n"
+        'Reply as JSON: {"label": "<code>", "confidence": "high", "medium" or "low"}'
     )
 
 
@@ -72,22 +66,6 @@ def frame_prompt(catalog: ClassCatalog, field_marks: bool = False,
     )
 
 
-def capture_prompt(catalog: ClassCatalog, n_frames: int, has_zoom: bool) -> str:
-    intro = (f"Images 1 to {n_frames} are photos from one trail-camera trigger, taken about "
-             "one second apart. The animal can move between the photos, and it can be "
-             "visible in only one of them. Classify the animal of this trigger.")
-    extra = ""
-    if has_zoom:
-        intro += (f" Image {n_frames + 1} is an enlarged part of one photo: the area that "
-                  "changed most between the photos.")
-        extra = ("- The enlarged image often shows the animal larger. But it can also show "
-                 "only moving plants, a shadow or a change in light.")
-    return build_prompt(
-        catalog, intro=intro, extra_rules=extra,
-        blank_rule="- Choose blank only if you looked carefully and no photo shows an animal.",
-    )
-
-
 def detector_prompt(catalog: ClassCatalog, n_crops: int, has_context: bool,
                     allow_blank: bool, field_marks: bool = False,
                     exclude: tuple[str, ...] = ()) -> str:
@@ -96,13 +74,15 @@ def detector_prompt(catalog: ClassCatalog, n_crops: int, has_context: bool,
     exclude: codes that are not in the answer list; blank is handled by allow_blank.
     """
     first_crop = 2 if has_context else 1
-    crops = (f"Image {first_crop} is" if n_crops == 1
-             else f"Images {first_crop} to {first_crop + n_crops - 1} are")
+    crops = (f"Image {first_crop} is an enlarged crop" if n_crops == 1
+             else f"Images {first_crop} to {first_crop + n_crops - 1} are enlarged crops")
     intro = "An animal detector found an animal in a trail-camera trigger. "
     if has_context:
         intro += "Image 1 is the full photo; the red box marks the animal. "
-    intro += (f"{crops} enlarged crops of the detected animal. Crops can come from different "
-              "photos of the same trigger, about one second apart. Identify the species.")
+    intro += f"{crops} of the detected animal. "
+    if n_crops > 1:
+        intro += "Crops can come from different photos of the same trigger, about one second apart. "
+    intro += "Identify the species."
     extra = ("- The crops are enlarged, so they can be blurred. Use the shape, the size "
              "compared with plants and trees, the ears, the tail and the legs.")
     if allow_blank:
@@ -132,7 +112,7 @@ def response_schema(catalog: ClassCatalog, exclude: tuple[str, ...] = ()) -> dic
 @dataclass(frozen=True)
 class ParsedAnswer:
     label: str          # a class code, or "invalid"
-    confidence: str     # "high", "low" or ""
+    confidence: str     # "high", "medium", "low" or ""
 
 
 _THINK = re.compile(r"<think>.*?</think>", re.DOTALL | re.IGNORECASE)

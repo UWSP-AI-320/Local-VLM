@@ -76,13 +76,6 @@ def prepare(img: Image.Image, side: int, enhanced: bool) -> Image.Image:
     return resize_to(enhance(img) if enhanced else img, side)
 
 
-def thumbnail(img: Image.Image, max_side: int) -> Image.Image:
-    """Make the image smaller if a side is larger than max_side; never larger."""
-    img = img.copy()
-    img.thumbnail((max_side, max_side), Image.Resampling.LANCZOS)
-    return img
-
-
 def square_crop(img: Image.Image, box: tuple[float, float, float, float], margin: float = 0.25,
                 min_px: int = 24) -> Image.Image:
     """A square crop around a normalized box (x, y, w, h), with a margin on each side."""

@@ -1,6 +1,6 @@
 """The MegaDetector pipeline strategy.
 
-For each sample (a capture event or one photo):
+For each sample (one photo):
 - no animal box at or above the threshold in any frame -> Decision("blank");
 - else -> the VLM gets the full photo with the best box drawn (optional) and
   enlarged crops of the best boxes, and chooses the species.
@@ -75,8 +75,9 @@ class DetectorCropStrategy:
                                      [(best.box, BOX_COLOUR)])
             model_images = [full] + crops
         outside = tuple(c for c in self.excluded_codes(catalog) if c != "blank")
-        prompt = prompting.detector_prompt(catalog, len(crops), self.context, self.allow_blank,
-                                           field_marks=self.species_hints, exclude=outside)
+        prompt = prompting.detector_prompt(
+            catalog, len(crops), self.context, self.allow_blank, field_marks=self.species_hints,
+            exclude=outside)
         return ModelInput(prompt, model_images)
 
     def preview(self, row: pd.Series, catalog: ClassCatalog, height: int = 260) -> Image.Image:

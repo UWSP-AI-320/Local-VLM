@@ -1,0 +1,84 @@
+image_id,label,pred_label,confidence,raw_response,files
+BEAR/SYFW6678,BEAR,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\BEAR\SYFW6678.JPG
+DEER/MFDC0216,DEER,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\DEER\MFDC0216.JPG
+DEER/MFDC0401,DEER,RACCOON,low,"{""label"": ""RACCOON"", ""confidence"": ""low""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\DEER\MFDC0401.JPG
+DEER/MFDC0413,DEER,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\DEER\MFDC0413.JPG
+DEER/MFDC0422,DEER,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\DEER\MFDC0422.JPG
+DEER/WLD_0145,DEER,COYOTE,low,"{""label"": ""COYOTE"", ""confidence"": ""low""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\DEER\WLD_0145.JPG
+DEER/WLD_0173,DEER,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\DEER\WLD_0173.JPG
+DEER/WLD_0200,DEER,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\DEER\WLD_0200.JPG
+RACCOON/SYFW00068 (2),RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW00068 (2).jpg
+RACCOON/SYFW00090,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW00090.jpg
+RACCOON/SYFW00091,RACCOON,SQUIRRELSANDCHIPMUNKS,high,"{""label"": ""SQUIRRELSANDCHIPMUNKS"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW00091.jpg
+RACCOON/SYFW00129,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW00129.jpg
+RACCOON/SYFW00147,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW00147.jpg
+RACCOON/SYFW00160 (2),RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW00160 (2).jpg
+RACCOON/SYFW00261,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW00261.jpg
+RACCOON/SYFW0066,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW0066.JPG
+RACCOON/SYFW01416,RACCOON,DEER,high,"{""label"": ""DEER"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01416.jpg
+RACCOON/SYFW01436,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01436.jpg
+RACCOON/SYFW01441,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01441.jpg
+RACCOON/SYFW01453,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01453.jpg
+RACCOON/SYFW01486,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01486.jpg
+RACCOON/SYFW01497,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01497.jpg
+RACCOON/SYFW01501,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01501.jpg
+RACCOON/SYFW01510,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01510.jpg
+RACCOON/SYFW01546,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01546.jpg
+RACCOON/SYFW01551,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01551.jpg
+RACCOON/SYFW01580,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01580.jpg
+RACCOON/SYFW01657,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01657.jpg
+RACCOON/SYFW01661,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01661.jpg
+RACCOON/SYFW01663,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01663.jpg
+RACCOON/SYFW01711,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01711.jpg
+RACCOON/SYFW01729,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01729.jpg
+RACCOON/SYFW01731,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01731.jpg
+RACCOON/SYFW01733,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01733.jpg
+RACCOON/SYFW01735,RACCOON,BEAR,high,"{""label"": ""BEAR"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01735.jpg
+RACCOON/SYFW01964,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW01964.jpg
+RACCOON/SYFW02109,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW02109.jpg
+RACCOON/SYFW02120,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW02120.jpg
+RACCOON/SYFW0309,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW0309.JPG
+RACCOON/SYFW06695,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW06695.jpg
+RACCOON/SYFW06696,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW06696.jpg
+RACCOON/SYFW06706,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW06706.jpg
+RACCOON/SYFW06851,RACCOON,COYOTE,high,"{""label"": ""COYOTE"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW06851.jpg
+RACCOON/SYFW06856,RACCOON,SQUIRRELSANDCHIPMUNKS,high,"{""label"": ""SQUIRRELSANDCHIPMUNKS"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW06856.jpg
+RACCOON/SYFW06872,RACCOON,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\RACCOON\SYFW06872.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00188,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW00188.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00229 (3),SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW00229 (3).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00231 (3),SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW00231 (3).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00236 (2),SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW00236 (2).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00425,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW00425.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00427,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW00427.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00429,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW00429.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00439,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW00439.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00445,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW00445.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00447,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW00447.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00449,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW00449.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00529,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW00529.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01465,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01465.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01481,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01481.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01483,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01483.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01593,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01593.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01613,SQUIRRELSANDCHIPMUNKS,RACCOON,high,"{""label"": ""RACCOON"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01613.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01629,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01629.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01631,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01631.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01704,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01704.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01708,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01708.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01759,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01759.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01762,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01762.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01798,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01798.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01800,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01800.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW0182 (2),SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW0182 (2).JPG
+SQUIRRELSANDCHIPMUNKS/SYFW01833,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01833.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01858,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01858.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01907,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01907.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01915,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW01915.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW02010,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW02010.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW02072,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW02072.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW02142,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW02142.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW02144,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW02144.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW02151,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW02151.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW02171,SQUIRRELSANDCHIPMUNKS,blank,high,"{""label"": ""blank"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\SQUIRRELSANDCHIPMUNKS\SYFW02171.jpg
+BLANK/SYFW00118,blank,SQUIRRELSANDCHIPMUNKS,high,"{""label"": ""SQUIRRELSANDCHIPMUNKS"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\BLANK\SYFW00118.jpg
+BLANK/SYFW00227 (3),blank,SQUIRRELSANDCHIPMUNKS,high,"{""label"": ""SQUIRRELSANDCHIPMUNKS"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\combinedFiltered\BLANK\SYFW00227 (3).jpg

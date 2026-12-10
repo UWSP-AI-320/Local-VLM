@@ -1,0 +1,859 @@
+image_id,label,pred_label,confidence,decided_by,raw_response,files
+2009947_0,BEAR,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\2009947_0.jpeg
+2011436_2,BEAR,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\2011436_2.jpeg
+2011460_2,BEAR,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\2011460_2.jpeg
+2013977_1,BEAR,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\2013977_1.jpeg
+2020642_2,BEAR,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\2020642_2.jpeg
+2020824_0,BEAR,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\2020824_0.jpeg
+2020854_1,BEAR,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\2020854_1.jpeg
+2020856_2,BEAR,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\2020856_2.jpeg
+2031363_2,BEAR,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\2031363_2.jpeg
+2050923_1,BEAR,RACCOON,medium,model,"{
+  ""label"": ""RACCOON"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\2050923_1.jpeg
+3040108_1,BEAR,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\3040108_1.jpeg
+3981078_0,BEAR,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\3981078_0.jpeg
+3994195_1,BEAR,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\3994195_1.jpeg
+4962152_1,BEAR,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\4962152_1.jpeg
+5034313_0,BEAR,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.07),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\5034313_0.jpeg
+6975098_1,BEAR,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\6975098_1.jpeg
+7915818_0,BEAR,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\7915818_0.jpeg
+7946199_0,BEAR,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\7946199_0.jpeg
+8128490_2,BEAR,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\8128490_2.jpeg
+8132372_2,BEAR,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BEAR\8132372_2.jpeg
+2021079_1,BOBCAT,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\2021079_1.jpeg
+2034085_0,BOBCAT,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\2034085_0.jpeg
+2048381_1,BOBCAT,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\2048381_1.jpeg
+3026127_1,BOBCAT,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\3026127_1.jpeg
+3822908_2,BOBCAT,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\3822908_2.jpeg
+3877925_1,BOBCAT,SNOWSHOEHARE,medium,model,"{
+  ""label"": ""SNOWSHOEHARE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\3877925_1.jpeg
+3966587_0,BOBCAT,COYOTE,medium,model,"{""label"": ""COYOTE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\3966587_0.jpeg
+3979221_0,BOBCAT,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\3979221_0.jpeg
+3995297_2,BOBCAT,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\3995297_2.jpeg
+4001942_1,BOBCAT,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\4001942_1.jpeg
+4962156_2,BOBCAT,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\4962156_2.jpeg
+4962388_0,BOBCAT,COYOTE,medium,model,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\4962388_0.jpeg
+4962956_0,BOBCAT,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\4962956_0.jpeg
+5014911_2,BOBCAT,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\5014911_2.jpeg
+7982846_1,BOBCAT,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\7982846_1.jpeg
+8001613_1,BOBCAT,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\8001613_1.jpeg
+8001961_1,BOBCAT,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\8001961_1.jpeg
+8179032_0,BOBCAT,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\8179032_0.jpeg
+8883421_1,BOBCAT,SNOWSHOEHARE,medium,model,"{
+  ""label"": ""SNOWSHOEHARE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\8883421_1.jpeg
+8902837_1,BOBCAT,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\BOBCAT\8902837_1.jpeg
+2019374_0,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\2019374_0.jpeg
+2041009_2,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\2041009_2.jpeg
+2050672_0,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\2050672_0.jpeg
+2978435_2,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.06),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\2978435_2.jpeg
+3855325_2,COTTONTAIL,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\3855325_2.jpeg
+3877726_0,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\3877726_0.jpeg
+4001364_1,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\4001364_1.jpeg
+4001863_0,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\4001863_0.jpeg
+4935804_1,COTTONTAIL,SQUIRRELSANDCHIPMUNKS,medium,model,"{
+  ""label"": ""SQUIRRELSANDCHIPMUNKS"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\4935804_1.jpeg
+4962158_0,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\4962158_0.jpeg
+4978980_0,COTTONTAIL,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\4978980_0.jpeg
+4978987_2,COTTONTAIL,RACCOON,medium,model,"{
+  ""label"": ""RACCOON"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\4978987_2.jpeg
+4987852_2,COTTONTAIL,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\4987852_2.jpeg
+4987994_2,COTTONTAIL,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\4987994_2.jpeg
+4994762_2,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\4994762_2.jpeg
+5031105_0,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\5031105_0.jpeg
+5031365_2,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\5031365_2.jpeg
+5034586_1,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\5034586_1.jpeg
+5035110_0,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\5035110_0.jpeg
+5035118_1,COTTONTAIL,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\5035118_1.jpeg
+5035153_2,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\5035153_2.jpeg
+5035355_2,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\5035355_2.jpeg
+5074184_2,COTTONTAIL,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\5074184_2.jpeg
+5077049_1,COTTONTAIL,SNOWSHOEHARE,medium,model,"{
+  ""label"": ""SNOWSHOEHARE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\5077049_1.jpeg
+6963881_0,COTTONTAIL,SNOWSHOEHARE,medium,model,"{
+  ""label"": ""SNOWSHOEHARE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\6963881_0.jpeg
+6970490_0,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\6970490_0.jpeg
+6976406_0,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\6976406_0.jpeg
+6980681_2,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\6980681_2.jpeg
+7155826_0,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\7155826_0.jpeg
+7155859_1,COTTONTAIL,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\7155859_1.jpeg
+7924718_0,COTTONTAIL,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\7924718_0.jpeg
+7925681_2,COTTONTAIL,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\7925681_2.jpeg
+8010940_2,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\8010940_2.jpeg
+8174135_1,COTTONTAIL,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\8174135_1.jpeg
+8326138_2,COTTONTAIL,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\8326138_2.jpeg
+8328876_2,COTTONTAIL,SNOWSHOEHARE,medium,model,"{
+  ""label"": ""SNOWSHOEHARE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\8328876_2.jpeg
+8329358_0,COTTONTAIL,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\8329358_0.jpeg
+8330398_1,COTTONTAIL,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\8330398_1.jpeg
+8330433_2,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\8330433_2.jpeg
+8331695_0,COTTONTAIL,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\8331695_0.jpeg
+8332123_1,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\8332123_1.jpeg
+8332278_1,COTTONTAIL,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\8332278_1.jpeg
+8335288_2,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\8335288_2.jpeg
+8340735_2,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\8340735_2.jpeg
+8884326_2,COTTONTAIL,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\8884326_2.jpeg
+9195840_0,COTTONTAIL,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COTTONTAIL\9195840_0.jpeg
+2019151_0,COYOTE,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\2019151_0.jpeg
+3868576_1,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\3868576_1.jpeg
+3869603_1,COYOTE,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\3869603_1.jpeg
+3877728_2,COYOTE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\3877728_2.jpeg
+3981725_0,COYOTE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\3981725_0.jpeg
+4005634_0,COYOTE,COTTONTAIL,medium,model,"{""label"": ""COTTONTAIL"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\4005634_0.jpeg
+4935890_2,COYOTE,DEER,high,model,"{""label"": ""DEER"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\4935890_2.jpeg
+4942061_0,COYOTE,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\4942061_0.jpeg
+4942150_0,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\4942150_0.jpeg
+4959808_0,COYOTE,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\4959808_0.jpeg
+5006480_1,COYOTE,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\5006480_1.jpeg
+5010106_2,COYOTE,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\5010106_2.jpeg
+5010112_2,COYOTE,DEER,high,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""high""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\5010112_2.jpeg
+5032882_0,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\5032882_0.jpeg
+5071023_1,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\5071023_1.jpeg
+5073792_2,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\5073792_2.jpeg
+6957941_1,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\6957941_1.jpeg
+6961605_0,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\6961605_0.jpeg
+6962036_2,COYOTE,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\6962036_2.jpeg
+6979581_2,COYOTE,DEER,high,model,"{""label"": ""DEER"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\6979581_2.jpeg
+7154246_1,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\7154246_1.jpeg
+7154734_2,COYOTE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\7154734_2.jpeg
+7920087_2,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\7920087_2.jpeg
+7949840_0,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\7949840_0.jpeg
+7970891_0,COYOTE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\7970891_0.jpeg
+8001993_1,COYOTE,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\8001993_1.jpeg
+8328483_1,COYOTE,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\8328483_1.jpeg
+8331144_0,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\8331144_0.jpeg
+8331665_2,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\8331665_2.jpeg
+8331676_0,COYOTE,SNOWSHOEHARE,medium,model,"{
+  ""label"": ""SNOWSHOEHARE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\8331676_0.jpeg
+8331701_2,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\8331701_2.jpeg
+8332166_2,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\8332166_2.jpeg
+8332198_0,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\8332198_0.jpeg
+8332328_0,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\8332328_0.jpeg
+8333188_0,COYOTE,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\8333188_0.jpeg
+8900804_2,COYOTE,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\8900804_2.jpeg
+8902523_2,COYOTE,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\8902523_2.jpeg
+8903009_1,COYOTE,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\8903009_1.jpeg
+9200108_0,COYOTE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\COYOTE\9200108_0.jpeg
+2017921_0,DEER,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\2017921_0.jpeg
+2022987_1,DEER,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\2022987_1.jpeg
+2033441_2,DEER,SNOWSHOEHARE,medium,model,"{
+  ""label"": ""SNOWSHOEHARE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\2033441_2.jpeg
+2045233_2,DEER,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\2045233_2.jpeg
+2048251_0,DEER,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\2048251_0.jpeg
+2969736_1,DEER,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\2969736_1.jpeg
+3014918_2,DEER,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\3014918_2.jpeg
+3039954_2,DEER,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\3039954_2.jpeg
+3853401_1,DEER,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\3853401_1.jpeg
+3878116_1,DEER,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.08),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\3878116_1.jpeg
+3982432_2,DEER,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\3982432_2.jpeg
+4986526_1,DEER,COYOTE,medium,model,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\4986526_1.jpeg
+5031707_0,DEER,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\5031707_0.jpeg
+5035241_0,DEER,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\5035241_0.jpeg
+5068381_0,DEER,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\5068381_0.jpeg
+5075550_0,DEER,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\5075550_0.jpeg
+6975174_2,DEER,COYOTE,medium,model,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\6975174_2.jpeg
+7920695_1,DEER,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\7920695_1.jpeg
+7946102_2,DEER,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\7946102_2.jpeg
+8148664_2,DEER,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\8148664_2.jpeg
+8883103_2,DEER,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\8883103_2.jpeg
+8884664_1,DEER,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\8884664_1.jpeg
+8887107_2,DEER,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\DEER\8887107_2.jpeg
+2043707_2,ELK,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\2043707_2.jpeg
+2043771_2,ELK,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\2043771_2.jpeg
+2044217_0,ELK,DEER,high,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""high""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\2044217_0.jpeg
+2044262_0,ELK,DEER,high,model,"{""label"": ""DEER"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\2044262_0.jpeg
+2044343_2,ELK,DEER,high,model,"{""label"": ""DEER"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\2044343_2.jpeg
+2046624_0,ELK,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\2046624_0.jpeg
+2046961_1,ELK,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\2046961_1.jpeg
+2047004_0,ELK,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\2047004_0.jpeg
+2047009_1,ELK,DEER,high,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""high""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\2047009_1.jpeg
+2047106_2,ELK,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.09),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\2047106_2.jpeg
+2047233_2,ELK,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.10),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\2047233_2.jpeg
+2047332_2,ELK,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\2047332_2.jpeg
+3979322_1,ELK,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\3979322_1.jpeg
+7918774_2,ELK,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\7918774_2.jpeg
+7919764_0,ELK,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\7919764_0.jpeg
+8325403_0,ELK,BEAR,medium,model,"{
+  ""label"": ""BEAR"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\8325403_0.jpeg
+8886596_1,ELK,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.08),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\ELK\8886596_1.jpeg
+2018155_2,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2018155_2.jpeg
+2019447_2,FOXGRAY,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2019447_2.jpeg
+2020769_2,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.07),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2020769_2.jpeg
+2020782_1,FOXGRAY,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2020782_1.jpeg
+2020978_2,FOXGRAY,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2020978_2.jpeg
+2021008_2,FOXGRAY,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2021008_2.jpeg
+2021051_1,FOXGRAY,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2021051_1.jpeg
+2022888_0,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2022888_0.jpeg
+2023020_2,FOXGRAY,COYOTE,medium,model,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2023020_2.jpeg
+2025417_0,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2025417_0.jpeg
+2042432_0,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2042432_0.jpeg
+2042457_2,FOXGRAY,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2042457_2.jpeg
+2044665_2,FOXGRAY,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2044665_2.jpeg
+2044725_1,FOXGRAY,COTTONTAIL,medium,model,"{
+  ""label"": ""COTTONTAIL"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2044725_1.jpeg
+2047610_2,FOXGRAY,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2047610_2.jpeg
+2047806_0,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2047806_0.jpeg
+2049061_2,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\2049061_2.jpeg
+3026448_2,FOXGRAY,COYOTE,medium,model,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\3026448_2.jpeg
+3836579_1,FOXGRAY,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\3836579_1.jpeg
+3998863_1,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\3998863_1.jpeg
+3998937_1,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\3998937_1.jpeg
+4001650_0,FOXGRAY,COYOTE,medium,model,"{""label"": ""COYOTE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\4001650_0.jpeg
+4933258_2,FOXGRAY,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\4933258_2.jpeg
+4935151_0,FOXGRAY,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\4935151_0.jpeg
+4944435_1,FOXGRAY,COYOTE,medium,model,"{""label"": ""COYOTE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\4944435_1.jpeg
+4979260_2,FOXGRAY,COYOTE,medium,model,"{""label"": ""COYOTE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\4979260_2.jpeg
+4986876_2,FOXGRAY,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\4986876_2.jpeg
+5031780_0,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\5031780_0.jpeg
+5031811_0,FOXGRAY,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\5031811_0.jpeg
+5034060_2,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\5034060_2.jpeg
+6957682_2,FOXGRAY,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\6957682_2.jpeg
+6967318_2,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\6967318_2.jpeg
+6975259_0,FOXGRAY,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\6975259_0.jpeg
+6975571_1,FOXGRAY,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\6975571_1.jpeg
+6978346_2,FOXGRAY,FOXRED,medium,model,"{""label"": ""FOXRED"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\6978346_2.jpeg
+6978380_2,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\6978380_2.jpeg
+6980040_2,FOXGRAY,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\6980040_2.jpeg
+7154675_0,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\7154675_0.jpeg
+7921929_0,FOXGRAY,FOXRED,medium,model,"{""label"": ""FOXRED"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\7921929_0.jpeg
+7924633_2,FOXGRAY,COYOTE,medium,model,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\7924633_2.jpeg
+7946138_0,FOXGRAY,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\7946138_0.jpeg
+7986618_2,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\7986618_2.jpeg
+7998236_1,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\7998236_1.jpeg
+8329272_2,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\8329272_2.jpeg
+8330769_2,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\8330769_2.jpeg
+8330966_0,FOXGRAY,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\8330966_0.jpeg
+8333905_1,FOXGRAY,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\8333905_1.jpeg
+8335657_0,FOXGRAY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\8335657_0.jpeg
+8340837_2,FOXGRAY,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\8340837_2.jpeg
+8883671_2,FOXGRAY,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXGRAY\8883671_2.jpeg
+2013132_2,FOXRED,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\2013132_2.jpeg
+2020614_2,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\2020614_2.jpeg
+2020733_2,FOXRED,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\2020733_2.jpeg
+2021408_1,FOXRED,DEER,high,model,"{""label"": ""DEER"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\2021408_1.jpeg
+2025798_2,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\2025798_2.jpeg
+2026027_1,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\2026027_1.jpeg
+2026305_1,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\2026305_1.jpeg
+2044487_1,FOXRED,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\2044487_1.jpeg
+2044738_0,FOXRED,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\2044738_0.jpeg
+2047215_2,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\2047215_2.jpeg
+3012835_0,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\3012835_0.jpeg
+3879209_1,FOXRED,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\3879209_1.jpeg
+3981823_2,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\3981823_2.jpeg
+4933213_1,FOXRED,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\4933213_1.jpeg
+4933285_1,FOXRED,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\4933285_1.jpeg
+4933305_0,FOXRED,COTTONTAIL,medium,model,"{
+  ""label"": ""COTTONTAIL"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\4933305_0.jpeg
+4935800_1,FOXRED,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\4935800_1.jpeg
+4935801_2,FOXRED,COTTONTAIL,medium,model,"{""label"": ""COTTONTAIL"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\4935801_2.jpeg
+4935808_1,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\4935808_1.jpeg
+4935810_2,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\4935810_2.jpeg
+4935855_1,FOXRED,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\4935855_1.jpeg
+4935927_1,FOXRED,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\4935927_1.jpeg
+4944769_2,FOXRED,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\4944769_2.jpeg
+4944806_1,FOXRED,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\4944806_1.jpeg
+4944812_2,FOXRED,COYOTE,medium,model,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\4944812_2.jpeg
+5034061_1,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\5034061_1.jpeg
+5034132_1,FOXRED,FOXGRAY,medium,model,"{
+  ""label"": ""FOXGRAY"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\5034132_1.jpeg
+5069313_1,FOXRED,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\5069313_1.jpeg
+6957910_0,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\6957910_0.jpeg
+6975001_0,FOXRED,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\6975001_0.jpeg
+6980489_0,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\6980489_0.jpeg
+6980518_0,FOXRED,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\6980518_0.jpeg
+7923351_2,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\7923351_2.jpeg
+8330777_2,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\8330777_2.jpeg
+8331459_2,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\8331459_2.jpeg
+8331816_1,FOXRED,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\8331816_1.jpeg
+8331818_1,FOXRED,COYOTE,medium,model,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\8331818_1.jpeg
+8332631_2,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.07),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\8332631_2.jpeg
+8332644_2,FOXRED,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.07),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\8332644_2.jpeg
+8902832_2,FOXRED,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\8902832_2.jpeg
+8902973_1,FOXRED,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\8902973_1.jpeg
+8903528_1,FOXRED,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\FOXRED\8903528_1.jpeg
+4954962_0,OPOSSUM,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\4954962_0.jpeg
+4955829_0,OPOSSUM,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\4955829_0.jpeg
+4979633_2,OPOSSUM,COTTONTAIL,medium,model,"{
+  ""label"": ""COTTONTAIL"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\4979633_2.jpeg
+4981400_0,OPOSSUM,PORCUPINE,medium,model,"{""label"": ""PORCUPINE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\4981400_0.jpeg
+4981553_0,OPOSSUM,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\4981553_0.jpeg
+4986841_1,OPOSSUM,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\4986841_1.jpeg
+4986857_2,OPOSSUM,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\4986857_2.jpeg
+4987860_0,OPOSSUM,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\4987860_0.jpeg
+5006492_1,OPOSSUM,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\5006492_1.jpeg
+5006595_0,OPOSSUM,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\5006595_0.jpeg
+5010033_0,OPOSSUM,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\5010033_0.jpeg
+5010038_0,OPOSSUM,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\5010038_0.jpeg
+5010040_0,OPOSSUM,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\5010040_0.jpeg
+5010079_0,OPOSSUM,RACCOON,medium,model,"{""label"": ""RACCOON"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\5010079_0.jpeg
+5010119_2,OPOSSUM,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\5010119_2.jpeg
+5035667_1,OPOSSUM,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\5035667_1.jpeg
+5071921_1,OPOSSUM,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\5071921_1.jpeg
+5073456_0,OPOSSUM,PORCUPINE,medium,model,"{""label"": ""PORCUPINE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\5073456_0.jpeg
+5073951_2,OPOSSUM,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\5073951_2.jpeg
+5074434_1,OPOSSUM,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\5074434_1.jpeg
+5077385_2,OPOSSUM,BEAR,medium,model,"{
+  ""label"": ""BEAR"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\5077385_2.jpeg
+5077403_2,OPOSSUM,PORCUPINE,medium,model,"{
+  ""label"": ""PORCUPINE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\5077403_2.jpeg
+6958104_2,OPOSSUM,PORCUPINE,medium,model,"{""label"": ""PORCUPINE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\6958104_2.jpeg
+6965555_2,OPOSSUM,BEAR,medium,model,"{
+  ""label"": ""BEAR"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\6965555_2.jpeg
+6970696_2,OPOSSUM,RACCOON,medium,model,"{""label"": ""RACCOON"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\6970696_2.jpeg
+6980575_1,OPOSSUM,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\6980575_1.jpeg
+6980701_2,OPOSSUM,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\6980701_2.jpeg
+6980967_1,OPOSSUM,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\6980967_1.jpeg
+7921182_1,OPOSSUM,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\7921182_1.jpeg
+7924733_0,OPOSSUM,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\7924733_0.jpeg
+7925291_0,OPOSSUM,RACCOON,medium,model,"{""label"": ""RACCOON"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\7925291_0.jpeg
+7925386_1,OPOSSUM,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\7925386_1.jpeg
+8158621_0,OPOSSUM,PORCUPINE,medium,model,"{""label"": ""PORCUPINE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\8158621_0.jpeg
+8158646_2,OPOSSUM,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\8158646_2.jpeg
+8171651_2,OPOSSUM,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\8171651_2.jpeg
+8172961_0,OPOSSUM,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\8172961_0.jpeg
+8327943_0,OPOSSUM,RACCOON,medium,model,"{""label"": ""RACCOON"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\8327943_0.jpeg
+8328229_0,OPOSSUM,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\8328229_0.jpeg
+8328649_2,OPOSSUM,RACCOON,medium,model,"{
+  ""label"": ""RACCOON"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\8328649_2.jpeg
+8328692_2,OPOSSUM,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\8328692_2.jpeg
+8328781_1,OPOSSUM,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\8328781_1.jpeg
+8328797_0,OPOSSUM,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\8328797_0.jpeg
+8330634_2,OPOSSUM,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\8330634_2.jpeg
+8333533_0,OPOSSUM,COYOTE,medium,model,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\8333533_0.jpeg
+9197494_2,OPOSSUM,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\OPOSSUM\9197494_2.jpeg
+2009548_1,PORCUPINE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2009548_1.jpeg
+2010180_1,PORCUPINE,BEAR,medium,model,"{
+  ""label"": ""BEAR"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2010180_1.jpeg
+2010239_1,PORCUPINE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2010239_1.jpeg
+2011323_2,PORCUPINE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2011323_2.jpeg
+2012492_1,PORCUPINE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2012492_1.jpeg
+2013012_2,PORCUPINE,RACCOON,medium,model,"{
+  ""label"": ""RACCOON"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2013012_2.jpeg
+2013213_2,PORCUPINE,BEAR,medium,model,"{
+  ""label"": ""BEAR"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2013213_2.jpeg
+2013214_0,PORCUPINE,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2013214_0.jpeg
+2013629_1,PORCUPINE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2013629_1.jpeg
+2014136_2,PORCUPINE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2014136_2.jpeg
+2014726_2,PORCUPINE,BEAR,medium,model,"{
+  ""label"": ""BEAR"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2014726_2.jpeg
+2020059_0,PORCUPINE,BEAR,medium,model,"{""label"": ""BEAR"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2020059_0.jpeg
+2020132_0,PORCUPINE,BEAR,medium,model,"{""label"": ""BEAR"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2020132_0.jpeg
+2021268_2,PORCUPINE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2021268_2.jpeg
+2021292_1,PORCUPINE,RACCOON,medium,model,"{
+  ""label"": ""RACCOON"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2021292_1.jpeg
+2030811_1,PORCUPINE,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.09),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2030811_1.jpeg
+2993638_0,PORCUPINE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\2993638_0.jpeg
+3007613_1,PORCUPINE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\3007613_1.jpeg
+3031067_1,PORCUPINE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\3031067_1.jpeg
+3040369_1,PORCUPINE,RACCOON,medium,model,"{""label"": ""RACCOON"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\3040369_1.jpeg
+3040472_2,PORCUPINE,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\3040472_2.jpeg
+3040504_1,PORCUPINE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\3040504_1.jpeg
+3040585_2,PORCUPINE,BEAR,medium,model,"{""label"": ""BEAR"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\3040585_2.jpeg
+3044531_0,PORCUPINE,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\3044531_0.jpeg
+3044532_0,PORCUPINE,RACCOON,medium,model,"{""label"": ""RACCOON"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\3044532_0.jpeg
+3852642_2,PORCUPINE,RACCOON,medium,model,"{
+  ""label"": ""RACCOON"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\3852642_2.jpeg
+3852644_0,PORCUPINE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\3852644_0.jpeg
+3879106_2,PORCUPINE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\3879106_2.jpeg
+3993298_0,PORCUPINE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\3993298_0.jpeg
+3998564_0,PORCUPINE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\3998564_0.jpeg
+5015162_0,PORCUPINE,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.08),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\5015162_0.jpeg
+5031054_1,PORCUPINE,RACCOON,medium,model,"{
+  ""label"": ""RACCOON"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\5031054_1.jpeg
+5066925_2,PORCUPINE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\5066925_2.jpeg
+5071206_1,PORCUPINE,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\5071206_1.jpeg
+7920222_0,PORCUPINE,BEAR,medium,model,"{
+  ""label"": ""BEAR"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\7920222_0.jpeg
+7950289_0,PORCUPINE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\7950289_0.jpeg
+7953229_1,PORCUPINE,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\7953229_1.jpeg
+7974842_0,PORCUPINE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\7974842_0.jpeg
+8116606_1,PORCUPINE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\8116606_1.jpeg
+8116722_2,PORCUPINE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\8116722_2.jpeg
+8330774_0,PORCUPINE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\PORCUPINE\8330774_0.jpeg
+2020796_2,RACCOON,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\2020796_2.jpeg
+2021712_0,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\2021712_0.jpeg
+2045896_0,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\2045896_0.jpeg
+2045948_0,RACCOON,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\2045948_0.jpeg
+2966194_0,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\2966194_0.jpeg
+3867924_1,RACCOON,SNOWSHOEHARE,medium,model,"{
+  ""label"": ""SNOWSHOEHARE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\3867924_1.jpeg
+3868624_1,RACCOON,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\3868624_1.jpeg
+3869473_1,RACCOON,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\3869473_1.jpeg
+3870658_1,RACCOON,ELK,medium,model,"{
+  ""label"": ""ELK"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\3870658_1.jpeg
+3870730_0,RACCOON,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\3870730_0.jpeg
+3874704_1,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\3874704_1.jpeg
+3881706_1,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\3881706_1.jpeg
+3881748_1,RACCOON,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\3881748_1.jpeg
+3974652_1,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\3974652_1.jpeg
+3980572_0,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\3980572_0.jpeg
+3980629_2,RACCOON,PORCUPINE,medium,model,"{
+  ""label"": ""PORCUPINE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\3980629_2.jpeg
+4933283_1,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\4933283_1.jpeg
+5012458_2,RACCOON,BEAR,medium,model,"{""label"": ""BEAR"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\5012458_2.jpeg
+5032927_2,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\5032927_2.jpeg
+5070673_2,RACCOON,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\5070673_2.jpeg
+5071400_0,RACCOON,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\5071400_0.jpeg
+6975115_1,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\6975115_1.jpeg
+7988125_2,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\7988125_2.jpeg
+8152772_1,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\8152772_1.jpeg
+8326795_2,RACCOON,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\8326795_2.jpeg
+8330735_1,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\8330735_1.jpeg
+8331186_1,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.08),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\8331186_1.jpeg
+8334763_2,RACCOON,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\8334763_2.jpeg
+8335515_0,RACCOON,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\8335515_0.jpeg
+8883846_1,RACCOON,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\RACCOON\8883846_1.jpeg
+2044985_0,SNOWSHOEHARE,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2044985_0.jpeg
+2050748_1,SNOWSHOEHARE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2050748_1.jpeg
+2966006_1,SNOWSHOEHARE,COTTONTAIL,high,model,"{""label"": ""COTTONTAIL"", ""confidence"": ""high""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2966006_1.jpeg
+2968996_0,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2968996_0.jpeg
+2978128_1,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2978128_1.jpeg
+2978492_0,SNOWSHOEHARE,COYOTE,medium,model,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2978492_0.jpeg
+2978493_1,SNOWSHOEHARE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2978493_1.jpeg
+2978879_1,SNOWSHOEHARE,COTTONTAIL,medium,model,"{
+  ""label"": ""COTTONTAIL"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2978879_1.jpeg
+2979461_1,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2979461_1.jpeg
+2979471_1,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2979471_1.jpeg
+2979724_0,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2979724_0.jpeg
+2979727_0,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.07),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2979727_0.jpeg
+2979782_0,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2979782_0.jpeg
+2979796_2,SNOWSHOEHARE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2979796_2.jpeg
+2980766_1,SNOWSHOEHARE,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\2980766_1.jpeg
+3852007_2,SNOWSHOEHARE,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\3852007_2.jpeg
+3877010_2,SNOWSHOEHARE,COTTONTAIL,medium,model,"{""label"": ""COTTONTAIL"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\3877010_2.jpeg
+5031475_0,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\5031475_0.jpeg
+5031481_0,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\5031481_0.jpeg
+5035299_0,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\5035299_0.jpeg
+5071334_2,SNOWSHOEHARE,COTTONTAIL,medium,model,"{""label"": ""COTTONTAIL"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\5071334_2.jpeg
+5071352_2,SNOWSHOEHARE,COTTONTAIL,high,model,"{
+  ""label"": ""COTTONTAIL"",
+  ""confidence"": ""high""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\5071352_2.jpeg
+8130739_2,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8130739_2.jpeg
+8326254_0,SNOWSHOEHARE,COYOTE,medium,model,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8326254_0.jpeg
+8332285_2,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8332285_2.jpeg
+8340712_1,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8340712_1.jpeg
+8341934_1,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8341934_1.jpeg
+8884284_2,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8884284_2.jpeg
+8884331_2,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8884331_2.jpeg
+8884334_1,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8884334_1.jpeg
+8884430_2,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8884430_2.jpeg
+8884431_0,SNOWSHOEHARE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8884431_0.jpeg
+8887081_0,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8887081_0.jpeg
+8892209_1,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8892209_1.jpeg
+8892225_0,SNOWSHOEHARE,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8892225_0.jpeg
+8901379_1,SNOWSHOEHARE,DEER,medium,model,"{
+  ""label"": ""DEER"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8901379_1.jpeg
+8902542_0,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8902542_0.jpeg
+8902551_2,SNOWSHOEHARE,COYOTE,medium,model,"{
+  ""label"": ""COYOTE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8902551_2.jpeg
+8903828_1,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8903828_1.jpeg
+8903875_0,SNOWSHOEHARE,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SNOWSHOEHARE\8903875_0.jpeg
+2017043_0,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\2017043_0.jpeg
+2020373_2,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\2020373_2.jpeg
+2021337_2,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\2021337_2.jpeg
+2032408_0,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\2032408_0.jpeg
+2040632_0,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\2040632_0.jpeg
+2043724_0,SQUIRRELSANDCHIPMUNKS,SNOWSHOEHARE,medium,model,"{
+  ""label"": ""SNOWSHOEHARE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\2043724_0.jpeg
+2044763_2,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.05),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\2044763_2.jpeg
+3024505_0,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\3024505_0.jpeg
+3028658_0,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\3028658_0.jpeg
+3854368_2,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\3854368_2.jpeg
+3869139_1,SQUIRRELSANDCHIPMUNKS,SNOWSHOEHARE,medium,model,"{
+  ""label"": ""SNOWSHOEHARE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\3869139_1.jpeg
+3870736_0,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\3870736_0.jpeg
+3878431_2,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.06),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\3878431_2.jpeg
+3922628_2,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.07),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\3922628_2.jpeg
+3974939_0,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\3974939_0.jpeg
+3980086_1,SQUIRRELSANDCHIPMUNKS,SNOWSHOEHARE,medium,model,"{
+  ""label"": ""SNOWSHOEHARE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\3980086_1.jpeg
+3999322_2,SQUIRRELSANDCHIPMUNKS,SNOWSHOEHARE,medium,model,"{
+  ""label"": ""SNOWSHOEHARE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\3999322_2.jpeg
+4933740_2,SQUIRRELSANDCHIPMUNKS,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\4933740_2.jpeg
+4935206_1,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\4935206_1.jpeg
+4943676_2,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\4943676_2.jpeg
+4944196_2,SQUIRRELSANDCHIPMUNKS,COTTONTAIL,medium,model,"{""label"": ""COTTONTAIL"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\4944196_2.jpeg
+4954958_2,SQUIRRELSANDCHIPMUNKS,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\4954958_2.jpeg
+4962991_2,SQUIRRELSANDCHIPMUNKS,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\4962991_2.jpeg
+4979296_1,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\4979296_1.jpeg
+4980108_2,SQUIRRELSANDCHIPMUNKS,SNOWSHOEHARE,medium,model,"{
+  ""label"": ""SNOWSHOEHARE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\4980108_2.jpeg
+4980221_0,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\4980221_0.jpeg
+6957594_2,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\6957594_2.jpeg
+6957644_1,SQUIRRELSANDCHIPMUNKS,COTTONTAIL,medium,model,"{""label"": ""COTTONTAIL"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\6957644_1.jpeg
+6964177_1,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\6964177_1.jpeg
+6975969_2,SQUIRRELSANDCHIPMUNKS,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\6975969_2.jpeg
+6976928_1,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\6976928_1.jpeg
+7920421_2,SQUIRRELSANDCHIPMUNKS,COTTONTAIL,medium,model,"{""label"": ""COTTONTAIL"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\7920421_2.jpeg
+7956397_1,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\7956397_1.jpeg
+8010075_1,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\8010075_1.jpeg
+8022270_1,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\8022270_1.jpeg
+8122059_2,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\8122059_2.jpeg
+8130087_2,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\8130087_2.jpeg
+8134815_0,SQUIRRELSANDCHIPMUNKS,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\8134815_0.jpeg
+8327742_2,SQUIRRELSANDCHIPMUNKS,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\8327742_2.jpeg
+8327974_0,SQUIRRELSANDCHIPMUNKS,COTTONTAIL,medium,model,"{""label"": ""COTTONTAIL"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\8327974_0.jpeg
+8885870_1,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.08),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\8885870_1.jpeg
+8903307_2,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\SQUIRRELSANDCHIPMUNKS\8903307_2.jpeg
+2025275_1,TURKEY,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\2025275_1.jpeg
+2045216_2,TURKEY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\2045216_2.jpeg
+3879404_1,TURKEY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\3879404_1.jpeg
+3960441_0,TURKEY,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\3960441_0.jpeg
+3960552_0,TURKEY,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\3960552_0.jpeg
+3996799_1,TURKEY,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.07),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\3996799_1.jpeg
+5031795_0,TURKEY,BEAR,medium,model,"{""label"": ""BEAR"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\5031795_0.jpeg
+5084974_0,TURKEY,PORCUPINE,medium,model,"{""label"": ""PORCUPINE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\5084974_0.jpeg
+6961348_1,TURKEY,COYOTE,medium,model,"{""label"": ""COYOTE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\6961348_1.jpeg
+6980591_0,TURKEY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\6980591_0.jpeg
+6980709_1,TURKEY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\6980709_1.jpeg
+6980954_1,TURKEY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\6980954_1.jpeg
+7954856_1,TURKEY,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\7954856_1.jpeg
+7955972_0,TURKEY,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\7955972_0.jpeg
+7960668_1,TURKEY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\7960668_1.jpeg
+7964431_1,TURKEY,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\TURKEY\7964431_1.jpeg
+2953403_2,blank,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\blank\2953403_2.jpeg
+2967599_2,blank,BOBCAT,medium,model,"{""label"": ""BOBCAT"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\blank\2967599_2.jpeg
+2989350_2,blank,SNOWSHOEHARE,medium,model,"{
+  ""label"": ""SNOWSHOEHARE"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\blank\2989350_2.jpeg
+3028031_0,blank,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\blank\3028031_0.jpeg
+3038942_2,blank,SNOWSHOEHARE,medium,model,"{""label"": ""SNOWSHOEHARE"", ""confidence"": ""medium""}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\blank\3038942_2.jpeg
+3039156_2,blank,BOBCAT,medium,model,"{
+  ""label"": ""BOBCAT"",
+  ""confidence"": ""medium""
+}",C:\Users\naedr\OneDrive - UWSP\snapshot_wisconsin\all\blank\3039156_2.jpeg
