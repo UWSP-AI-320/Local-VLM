@@ -1,10 +1,12 @@
-"""The class list, loaded from the CNN project's configs/classes.json."""
+"""The class list, loaded from configs/classes.json (a copy of the CNN project's file)."""
 
 from __future__ import annotations
 
 import json
 from dataclasses import dataclass
 from pathlib import Path
+
+import numpy as np
 
 # Readable names for the prompt. The codes are the dataset folder names.
 DISPLAY_NAMES = {
@@ -84,6 +86,10 @@ class ClassCatalog:
     def index_of(self, code: str) -> int:
         """Class index; any non-class answer (invalid, error) gets len(codes)."""
         return self.codes.index(code) if code in self.codes else len(self.codes)
+
+    def encode(self, labels) -> np.ndarray:
+        """Class indices of a pandas Series of codes (see index_of)."""
+        return labels.map(self.index_of).to_numpy()
 
     def ids(self, codes) -> list[int]:
         return [self.codes.index(c) for c in codes if c in self.codes]

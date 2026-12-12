@@ -1,0 +1,36 @@
+image_id,label,pred_label,confidence,decided_by,raw_response,files
+BEAR/SYFW6678,BEAR,TURKEY,medium,model,"{""label"": ""TURKEY"", ""confidence"": ""medium""}",BEAR/SYFW6678.JPG
+DEER/MFDC0173,DEER,COYOTE,medium,model,"{""label"": ""COYOTE"", ""confidence"": ""medium""}",DEER/MFDC0173.JPG
+DEER/MFDC0187,DEER,COYOTE,medium,model,"{""label"": ""COYOTE"", ""confidence"": ""medium""}",DEER/MFDC0187.JPG
+DEER/MFDC0269,DEER,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),DEER/MFDC0269.JPG
+DEER/SYFW01887,DEER,SQUIRRELSANDCHIPMUNKS,medium,model,"{""label"": ""SQUIRRELSANDCHIPMUNKS"", ""confidence"": ""medium""}",DEER/SYFW01887.jpg
+DEER/SYFW02078,DEER,RACCOON,medium,model,"{""label"": ""RACCOON"", ""confidence"": ""medium""}",DEER/SYFW02078.jpg
+RACCOON/SYFW00090,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.07),RACCOON/SYFW00090.jpg
+RACCOON/SYFW01580,RACCOON,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",RACCOON/SYFW01580.jpg
+RACCOON/SYFW06706,RACCOON,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),RACCOON/SYFW06706.jpg
+RACCOON/SYFW06856,RACCOON,SQUIRRELSANDCHIPMUNKS,medium,model,"{""label"": ""SQUIRRELSANDCHIPMUNKS"", ""confidence"": ""medium""}",RACCOON/SYFW06856.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00046,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW00046.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00105 (3),SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW00105 (3).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00143,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW00143.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00152 (3),SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW00152 (3).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00186 (2),SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW00186 (2).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00202 (2),SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.09),SQUIRRELSANDCHIPMUNKS/SYFW00202 (2).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00207 (2),SQUIRRELSANDCHIPMUNKS,COYOTE,medium,model,"{""label"": ""COYOTE"", ""confidence"": ""medium""}",SQUIRRELSANDCHIPMUNKS/SYFW00207 (2).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00234,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW00234.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00236 (2),SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW00236 (2).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01465,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW01465.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01481,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW01481.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01483,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW01483.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01593,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW01593.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01631,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW01631.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01759,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW01759.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01798,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW01798.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01833,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: 0.07),SQUIRRELSANDCHIPMUNKS/SYFW01833.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01915,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW01915.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW02142,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW02142.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW02171,SQUIRRELSANDCHIPMUNKS,blank,,detector,detector: no animal box >= 0.10 (best animal box: none),SQUIRRELSANDCHIPMUNKS/SYFW02171.jpg
+BLANK/SYFW00085,blank,SQUIRRELSANDCHIPMUNKS,medium,model,"{
+  ""label"": ""SQUIRRELSANDCHIPMUNKS"",
+  ""confidence"": ""medium""
+}",BLANK/SYFW00085.jpg
+BLANK/SYFW00373 (2),blank,SQUIRRELSANDCHIPMUNKS,medium,model,"{""label"": ""SQUIRRELSANDCHIPMUNKS"", ""confidence"": ""medium""}",BLANK/SYFW00373 (2).jpg

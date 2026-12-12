@@ -1,0 +1,20 @@
+# File locations for this computer.
+#
+# 1. Copy this file to config.yml (in the same folder). Git ignores config.yml.
+# 2. Write your paths below. Remove the "#" in front of each line that you change.
+# 3. Restart the Jupyter kernel, then run the "Settings" cell. Each path must show OK.
+
+paths:
+  # Low-resolution photos: the extracted dataset, one folder per class (all/DEER/2007873_0.jpeg).
+  # The default is the empty folder data/all in the project. Extract the photos into it,
+  # or write another path, for example 'C:\data\snapshot_wisconsin\all'.
+  images_root: data/all
+
+  # High-resolution photos (the team's own photos), one sub-folder per class.
+  # The default is the empty folder data/combinedFiltered in the project. Extract the photos
+  # into it, or write another path, for example 'C:\data\snapshot_wisconsin\combinedFiltered'.
+  own_images_root: data/combinedFiltered
+
+  # Where this project writes its predictions and scores.
+  # Default: results (in the project folder)
+  # output_dir: results

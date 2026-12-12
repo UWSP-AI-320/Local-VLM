@@ -1,0 +1,58 @@
+image_id,label,pred_label,confidence,decided_by,raw_response,files
+BEAR/SYFW6678,BEAR,RACCOON,medium,model,"{""label"": ""RACCOON"", ""confidence"": ""medium""}",BEAR/SYFW6678.JPG
+DEER/MFDC0173,DEER,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",DEER/MFDC0173.JPG
+DEER/MFDC0187,DEER,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",DEER/MFDC0187.JPG
+DEER/MFDC0269,DEER,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",DEER/MFDC0269.JPG
+DEER/SYFW01887,DEER,SQUIRRELSANDCHIPMUNKS,high,model,"{""label"": ""SQUIRRELSANDCHIPMUNKS"", ""confidence"": ""high""}",DEER/SYFW01887.jpg
+RACCOON/SYFW00068 (2),RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW00068 (2).jpg
+RACCOON/SYFW00090,RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW00090.jpg
+RACCOON/SYFW00091,RACCOON,SQUIRRELSANDCHIPMUNKS,high,model,"{""label"": ""SQUIRRELSANDCHIPMUNKS"", ""confidence"": ""high""}",RACCOON/SYFW00091.jpg
+RACCOON/SYFW00129,RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW00129.jpg
+RACCOON/SYFW01436,RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW01436.jpg
+RACCOON/SYFW01453,RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW01453.jpg
+RACCOON/SYFW01486,RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW01486.jpg
+RACCOON/SYFW01497,RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW01497.jpg
+RACCOON/SYFW01580,RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW01580.jpg
+RACCOON/SYFW01663,RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW01663.jpg
+RACCOON/SYFW01711,RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW01711.jpg
+RACCOON/SYFW01731,RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW01731.jpg
+RACCOON/SYFW01735,RACCOON,BEAR,medium,model,"{""label"": ""BEAR"", ""confidence"": ""medium""}",RACCOON/SYFW01735.jpg
+RACCOON/SYFW02109,RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW02109.jpg
+RACCOON/SYFW0309,RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW0309.JPG
+RACCOON/SYFW06696,RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW06696.jpg
+RACCOON/SYFW06706,RACCOON,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",RACCOON/SYFW06706.jpg
+RACCOON/SYFW06851,RACCOON,DEER,medium,model,"{""label"": ""DEER"", ""confidence"": ""medium""}",RACCOON/SYFW06851.jpg
+RACCOON/SYFW06856,RACCOON,SQUIRRELSANDCHIPMUNKS,high,model,"{""label"": ""SQUIRRELSANDCHIPMUNKS"", ""confidence"": ""high""}",RACCOON/SYFW06856.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00025 (3),SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00025 (3).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00046,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00046.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00083 (3),SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00083 (3).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00097,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00097.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00105 (3),SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00105 (3).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00143,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00143.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00152 (3),SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00152 (3).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00186 (2),SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00186 (2).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00188,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00188.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00190,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00190.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00193 (2),SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00193 (2).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00202 (2),SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00202 (2).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00207 (2),SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00207 (2).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00234,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00234.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00236 (2),SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00236 (2).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00328 (2),SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00328 (2).jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00427,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00427.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00429,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00429.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00439,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00439.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW00445,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW00445.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01465,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW01465.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01481,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW01481.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01483,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW01483.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01593,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW01593.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01631,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW01631.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01759,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW01759.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01798,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW01798.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01800,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW01800.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01833,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW01833.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW01915,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW01915.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW02010,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW02010.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW02142,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW02142.jpg
+SQUIRRELSANDCHIPMUNKS/SYFW02171,SQUIRRELSANDCHIPMUNKS,blank,high,model,"{""label"": ""blank"", ""confidence"": ""high""}",SQUIRRELSANDCHIPMUNKS/SYFW02171.jpg

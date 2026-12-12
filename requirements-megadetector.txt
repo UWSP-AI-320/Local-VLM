@@ -1,4 +1,4 @@
-# For notebooks/vlm_megadetector.ipynb only.
+# For the notebooks/*_megadetector.ipynb notebooks only.
 # Install AFTER requirements.txt and AFTER the CUDA build of PyTorch (see README),
 # or pip installs a CPU-only PyTorch on Windows.
 megadetector>=10.0

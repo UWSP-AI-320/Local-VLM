@@ -30,6 +30,9 @@ SEARCH_RULES = (
 )
 
 
+FIELD_MARKS_RULE = ("- Compare the animal with the features in the list. At night, use the "
+                    "shape, the size, the tail and the ears, not the colour.")
+
 CONFIDENCE_RULES = (
     "Confidence:\n"
     "- high: you see the identification features clearly and you are sure.\n"
@@ -56,8 +59,7 @@ def build_prompt(catalog: ClassCatalog, intro: str, blank_rule: str, extra_rules
 
 def frame_prompt(catalog: ClassCatalog, field_marks: bool = False,
                  exclude: tuple[str, ...] = ()) -> str:
-    extra = ("- Compare the animal with the features in the list. At night, use the shape, "
-             "the size, the tail and the ears, not the colour.") if field_marks else ""
+    extra = FIELD_MARKS_RULE if field_marks else ""
     return build_prompt(
         catalog,
         intro="Classify this trail-camera photo.",
@@ -71,7 +73,8 @@ def detector_prompt(catalog: ClassCatalog, n_crops: int, has_context: bool,
                     exclude: tuple[str, ...] = ()) -> str:
     """Species prompt for the MegaDetector pipeline (an animal box was found).
 
-    exclude: codes that are not in the answer list; blank is handled by allow_blank.
+    exclude: codes that are not in the answer list. If allow_blank is False, it must
+    contain "blank" (the strategy gives the same codes to the answer schema).
     """
     first_crop = 2 if has_context else 1
     crops = (f"Image {first_crop} is an enlarged crop" if n_crops == 1
@@ -90,10 +93,8 @@ def detector_prompt(catalog: ClassCatalog, n_crops: int, has_context: bool,
                       "no animal (for example a log, a rock, leaves or a shadow).")
     else:
         blank_rule = "- There is an animal. Choose the most likely species, even if you are not sure."
-        exclude = tuple(exclude) + ("blank",)
     if field_marks:
-        extra += ("\n- Compare the animal with the features in the list. At night, use the "
-                  "shape, the size, the tail and the ears, not the colour.")
+        extra += f"\n{FIELD_MARKS_RULE}"
     return build_prompt(catalog, intro=intro, blank_rule=blank_rule, extra_rules=extra,
                         exclude=exclude, field_marks=field_marks)
 

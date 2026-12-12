@@ -23,7 +23,7 @@ from typing import Iterable, Mapping, Protocol
 import pandas as pd
 from tqdm.auto import tqdm
 
-ANIMAL, PERSON, VEHICLE = "1", "2", "3"
+ANIMAL = "1"   # MegaDetector categories: 1 animal, 2 person, 3 vehicle
 
 
 @dataclass(frozen=True)

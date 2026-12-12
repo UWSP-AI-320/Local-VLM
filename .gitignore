@@ -4,3 +4,8 @@ __pycache__/
 *.pyc
 results/cache/
 notebooks/executed/
+# Photos (only the empty folders are in git)
+data/*/*
+!data/*/.gitkeep
+# Local file locations (copy config.example.yml)
+config.yml

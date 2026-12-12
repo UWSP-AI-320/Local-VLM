@@ -1,0 +1,5 @@
+evaluation,run,images,macro_f1,accuracy,macro_f1_day,macro_f1_night,recall_common,recall_uncommon,high_confidence_share,accuracy_high_confidence,medium_confidence_share,accuracy_medium_confidence,low_confidence_share,accuracy_low_confidence,mean_seconds_per_image
+lowres / base,lowres_base_qwen3.5-9b_all_frame_px640_enh_hints2,7704.0000,0.3788,0.4333,0.4510,0.3257,0.4958,0.1919,0.8128,0.3938,0.1872,0.6047,0.0000,,1.1412
+lowres / megadetector,lowres_megadetector_qwen3.5-9b_all_mdv5a_t0.10_crop672_enh_ctx448_x2_hints2,7704.0000,0.3572,0.4151,0.3940,0.3063,0.4561,0.2598,0.1847,0.8665,0.4766,0.3502,0.0000,,1.0852
+highres / base (present classes only),highres_base_qwen3.5-9b_n50_frame_px1024_enh_hints2_present,229.0000,0.8293,0.7511,0.6867,0.7230,0.8133,0.9524,0.9083,0.7404,0.0917,0.8571,0.0000,,1.1433
+highres / megadetector (present classes only),highres_megadetector_qwen3.5-9b_n50_mdv5a_t0.10_crop672_enh_ctx448_x2_hints2_present,229.0000,0.8156,0.8603,0.8975,0.7932,0.8967,0.9524,0.4279,1.0000,0.2664,0.8361,0.0000,,0.9931

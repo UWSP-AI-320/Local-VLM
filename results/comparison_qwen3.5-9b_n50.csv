@@ -1,5 +1,0 @@
-evaluation,run,images,macro_f1,accuracy,macro_f1_day,macro_f1_night,recall_common,recall_uncommon,high_confidence_share,accuracy_high_confidence,medium_confidence_share,accuracy_medium_confidence,low_confidence_share,accuracy_low_confidence,mean_seconds_per_image
-lowres / base,lowres_base_qwen3.5-9b_n50_frame_px640_enh_hints2_site,750.0000,0.3704,0.3627,0.5618,0.2952,0.4950,0.2114,0.7907,0.3221,0.2093,0.5159,0.0000,,1.1872
-lowres / megadetector,lowres_megadetector_qwen3.5-9b_n50_mdv5a_t0.10_crop672_enh_ctx448_x2_hints2_site,750.0000,0.3578,0.3640,0.5196,0.2788,0.4525,0.2629,0.1373,0.9029,0.5280,0.3434,0.0000,,1.0798
-highres / base,highres_base_qwen3.5-9b_n50_frame_px1024_enh_hints2_site,229.0000,0.8293,0.7511,0.6867,0.7230,0.8133,0.9524,0.9083,0.7404,0.0917,0.8571,0.0000,,1.3129
-highres / megadetector,highres_megadetector_qwen3.5-9b_n50_mdv5a_t0.10_crop672_enh_ctx448_x2_hints2_site,229.0000,0.8035,0.8559,0.8831,0.7932,0.8729,0.9524,0.4279,0.9898,0.2664,0.8361,0.0000,,0.9763

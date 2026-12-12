@@ -1,3 +1,0 @@
-run,samples,macro_f1,accuracy,accuracy_high_confidence
-no detector (this notebook),366,0.7586,0.7732,0.7756
-mdv5a_t0.10_crop672_enh_ctx448_x2_hints2_site,366,0.7778,0.8470,0.9745

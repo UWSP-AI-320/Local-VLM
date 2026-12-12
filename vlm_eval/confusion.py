@@ -4,22 +4,21 @@ The CNN figure is made by scripts/generate_figures.py (fig2) in the CNN
 repository. This module copies its style, so that the VLM matrices and the B0
 matrix can be compared side by side:
 
-- rows = true animal, columns = predicted animal, in the classes.json order;
+- rows = true animal, columns = predicted animal, in the classes.json order
+  (the common classes with blank first, then the uncommon classes);
 - the cell colour and text are the row % ("Blues" scale, 0-100);
-- lines separate the common classes (with blank) from the uncommon classes;
 - cells under 0.5 % are left empty.
+
+The rows are the classes in the labels (all 15 for Snapshot Wisconsin, fewer for
+the own photos). The columns are those classes, then (after a line) the other
+classes that the model answered. Invalid and error answers get no column.
 
 Usage (all notebooks):
 
     matrices = ConfusionMatrixFactory(catalog, metrics)
-    matrix = matrices.create(results)                     # all 15 classes (Snapshot Wisconsin)
-    matrix = matrices.create(results, present_only=True)  # only the classes of this data
+    matrix = matrices.create(results, unit="photos")
     matrix.to_csv(path)
     matrix.plot(title, note=..., save_to=...)
-
-present_only=True is for a photo set with fewer classes (the own photos): the
-rows are the classes in the labels, and the columns are those classes, then
-(after a line) the other answers of the model.
 """
 
 from __future__ import annotations
@@ -54,9 +53,7 @@ STYLE = {
     "figure.facecolor": SURFACE, "axes.facecolor": SURFACE, "savefig.dpi": 200,
     "axes.titlesize": 10, "axes.titleweight": "bold", "axes.titlecolor": INK,
 }
-STANDARD_NOTE = ("Lines separate the 7 common species and blank (top/left) from the 7 uncommon "
-                 "species. Cells under 0.5% are left empty.")
-PRESENT_NOTE = ("Rows: the classes in this photo set. Columns right of the line: answers that "
+NOTE = ("Rows: the classes in this photo set. Columns right of the line: answers that "
                 "are not a class of this set. Cells under 0.5% are left empty.")
 
 
@@ -71,10 +68,8 @@ class ConfusionMatrix:
     """Counts per (true class, predicted class). Make it with ConfusionMatrixFactory."""
 
     counts: pd.DataFrame          # rows: true classes; columns: predicted classes (+ other)
-    row_split: int | None         # horizontal line before this row (None: no line)
-    col_split: int | None         # vertical line before this column (None: no line)
+    col_split: int | None = None  # vertical line before this column (None: no line)
     unit: str = "samples"
-    standard_note: str = STANDARD_NOTE
 
     @property
     def percent(self) -> pd.DataFrame:
@@ -107,15 +102,13 @@ class ConfusionMatrix:
             ax.set_ylabel("True animal")
             for spine in ax.spines.values():
                 spine.set_visible(False)
-            if self.row_split:
-                ax.axhline(self.row_split - 0.5, color=INK2, lw=0.8)
             if self.col_split:
                 ax.axvline(self.col_split - 0.5, color=INK2, lw=0.8)
             bar = fig.colorbar(im, ax=ax, fraction=0.04, pad=0.02)
             bar.set_label(f"% of the true animal's {self.unit}", color=INK2)
             bar.outline.set_visible(False)
             ax.set_title(title)
-            text = " ".join(filter(None, [self.standard_note, note]))
+            text = " ".join(filter(None, [NOTE, note]))
             if full:
                 ax.text(0, -0.30, text, fontsize=7, color=INK2, transform=ax.transAxes, wrap=True)
             else:   # under the rotated tick labels and the axis title
@@ -132,7 +125,7 @@ class ConfusionMatrix:
 class ConfusionMatrixFactory:
     """Makes ConfusionMatrix objects with the project's class order and metrics.
 
-    The counts come from the shared metrics module (src/metrics.py), like B0.
+    The counts come from the shared metrics module (vlm_eval/metrics.py), like B0.
     """
 
     def __init__(self, catalog: ClassCatalog, metrics: ModuleType):
@@ -140,32 +133,24 @@ class ConfusionMatrixFactory:
         self._metrics = metrics
         self._order = self._class_order(catalog)
 
-    def create(self, results: pd.DataFrame, unit: str = "samples",
-               present_only: bool = False) -> ConfusionMatrix:
+    def create(self, results: pd.DataFrame, unit: str = "samples") -> ConfusionMatrix:
         """results: one row per sample with 'label' and 'pred_label' columns.
 
-        Answers that are not a class (invalid, error) go to an 'other' column,
-        which is shown only if it is not empty.
+        The rows are the classes in the labels. The columns are those classes, then
+        the other classes that the model answered. Invalid and error answers (no class)
+        get no column: the scores still count them as wrong.
         """
         codes = list(self._catalog.codes)
-        y_true = results["label"].map(self._catalog.index_of).to_numpy()
-        y_pred = results["pred_label"].map(self._catalog.index_of).to_numpy()
+        y_true = self._catalog.encode(results["label"])
+        y_pred = self._catalog.encode(results["pred_label"])
         cm = self._metrics.confusion(y_true, y_pred, len(codes) + 1)
         counts = pd.DataFrame(cm, index=codes + [OTHER], columns=codes + [OTHER])
         counts = counts.loc[self._order, self._order + [OTHER]]
-        if counts[OTHER].sum() == 0:
-            counts = counts.drop(columns=OTHER)
-        if present_only:
-            return self._present_only(counts, unit)
-        n_common = len(self._catalog.common)
-        return ConfusionMatrix(counts, row_split=n_common, col_split=n_common, unit=unit)
-
-    def _present_only(self, counts: pd.DataFrame, unit: str) -> ConfusionMatrix:
         rows = [c for c in counts.index if counts.loc[c].sum() > 0]
-        extra = [c for c in counts.columns if c not in rows and counts[c].sum() > 0]
-        counts = counts.loc[rows, rows + extra]
-        return ConfusionMatrix(counts, row_split=None, col_split=len(rows) if extra else None,
-                               unit=unit, standard_note=PRESENT_NOTE)
+        extra = [c for c in counts.columns
+                 if c not in rows and c != OTHER and counts[c].sum() > 0]
+        return ConfusionMatrix(counts.loc[rows, rows + extra],
+                               col_split=len(rows) if extra else None, unit=unit)
 
     @staticmethod
     def _class_order(catalog: ClassCatalog) -> list[str]:

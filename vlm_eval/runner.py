@@ -88,24 +88,21 @@ class PredictionRunner:
         return load_results(self.output_csv)
 
     def _append(self, record: dict) -> None:
-        """Append one row. An existing file keeps its own columns (older runs had fewer)."""
+        """Append one row (with the header if the file is new)."""
         self.output_csv.parent.mkdir(parents=True, exist_ok=True)
         new_file = not self.output_csv.is_file()
-        columns = OUTPUT_COLUMNS if new_file else self._existing_columns()
         with self.output_csv.open("a", newline="", encoding="utf-8") as fh:
-            writer = csv.DictWriter(fh, fieldnames=columns, extrasaction="ignore", restval="")
+            writer = csv.DictWriter(fh, fieldnames=OUTPUT_COLUMNS)
             if new_file:
                 writer.writeheader()
             writer.writerow(record)
 
-    def _existing_columns(self) -> list[str]:
-        with self.output_csv.open(newline="", encoding="utf-8") as fh:
-            return next(csv.reader(fh))
-
 
 # --- saved runs ------------------------------------------------------------------
+# The score files that the notebooks write next to a run ("_per_class" also
+# matches "_vs_pipeline_per_class").
 DERIVED_SUFFIXES = ("_summary", "_per_class", "_confusion", "_breakdown", "_wrong", "_vs_b0",
-                    "_vs_pipeline", "_vs_pipeline_per_class")
+                    "_vs_pipeline")
 
 
 def load_results(path: Path) -> pd.DataFrame:
@@ -118,12 +115,10 @@ def load_results(path: Path) -> pd.DataFrame:
     for col in ["is_common", "is_night"]:
         res[col] = res[col].astype(str).str.lower().eq("true")
     res["seconds"] = pd.to_numeric(res["seconds"], errors="coerce")
-    if "decided_by" not in res:
-        res["decided_by"] = MODEL
     return res
 
 
-def result_files(output_dir: Path, prefix: str) -> list[Path]:
-    """The saved runs whose file name starts with prefix (not the derived score files)."""
-    return sorted(p for p in Path(output_dir).glob(f"{prefix}*.csv")
+def result_files(output_dir: Path, prefix: str, pattern: str = "*") -> list[Path]:
+    """The saved runs that match <prefix><pattern>.csv (not the derived score files)."""
+    return sorted(p for p in Path(output_dir).glob(f"{prefix}{pattern}.csv")
                   if not p.stem.endswith(DERIVED_SUFFIXES))

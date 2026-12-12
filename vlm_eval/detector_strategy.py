@@ -36,7 +36,7 @@ class DetectorCropStrategy:
     allow_blank: bool = False
     species_hints: bool = True
     context_side: int = 448   # the full photo shows only where the animal is
-    answer_codes: tuple[str, ...] | None = None   # e.g. the classes of a photo set
+    answer_codes: tuple[str, ...] | None = None   # never from the labels of the scored photos
     margin: float = 0.25
 
     @property
@@ -46,10 +46,10 @@ class DetectorCropStrategy:
                 f"{f'_ctx{self.context_side}' if self.context else ''}"
                 f"_x{self.max_crops}{'_blankok' if self.allow_blank else ''}"
                 f"{f'_hints{HINTS_VERSION}' if self.species_hints else ''}"
-                f"{'_site' if self.answer_codes else ''}")
+                f"{'_present' if self.answer_codes else ''}")
 
     def excluded_codes(self, catalog: ClassCatalog) -> tuple[str, ...]:
-        """Codes that are not in the answer list."""
+        """Codes that are not in the answer list (the prompt and the answer schema)."""
         outside = tuple(c for c in catalog.codes
                         if self.answer_codes and c not in self.answer_codes and c != "blank")
         return outside + (() if self.allow_blank else ("blank",))
@@ -74,10 +74,9 @@ class DetectorCropStrategy:
             full = images.draw_boxes(self._enhance(images.resize_to(frames[i], self.context_side)),
                                      [(best.box, BOX_COLOUR)])
             model_images = [full] + crops
-        outside = tuple(c for c in self.excluded_codes(catalog) if c != "blank")
         prompt = prompting.detector_prompt(
             catalog, len(crops), self.context, self.allow_blank, field_marks=self.species_hints,
-            exclude=outside)
+            exclude=self.excluded_codes(catalog))
         return ModelInput(prompt, model_images)
 
     def preview(self, row: pd.Series, catalog: ClassCatalog, height: int = 260) -> Image.Image:

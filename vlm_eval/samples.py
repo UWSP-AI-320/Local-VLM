@@ -10,10 +10,11 @@ There are two datasets (see DATASETS):
 - highres: the own full-resolution photos (combinedFiltered), one sub-folder per
            class. No public model has seen them.
 
-Each evaluation uses at most `per_class` photos of each class, selected at
-random with a fixed seed. A class with fewer photos keeps all of them. The same
-dataset, per_class and seed always give the same photos, so the base run and the
-MegaDetector run of a dataset use the same photos.
+The number of photos comes from Settings.sample_sizes. lowres uses every frame
+of the grouped test split (the same test set as the CNN project). highres uses at
+most 50 random photos per class, one per capture, with a fixed seed. The same
+settings always give the same photos, so the base run and the MegaDetector run of
+a dataset use the same photos.
 """
 
 from __future__ import annotations
@@ -94,20 +95,22 @@ def excluded_folders(root: Path, catalog: ClassCatalog) -> dict[str, int]:
 
 
 # --- which photos ------------------------------------------------------------
-def balanced_sample(meta: pd.DataFrame, per_class: int, seed: int = 0) -> pd.DataFrame:
+def balanced_sample(meta: pd.DataFrame, per_class: int | None, seed: int = 0) -> pd.DataFrame:
     """At most per_class random photos per class, one photo per capture event.
 
-    A class with fewer photos keeps all of them.
+    A class with fewer photos keeps all of them. per_class None: every photo (all frames).
     """
+    if per_class is None:
+        return meta.sort_values(["label", "image_id"]).reset_index(drop=True)
     one_per_capture = meta.sample(frac=1.0, random_state=seed).drop_duplicates("capture_id")
     parts = [g.head(per_class) for _, g in one_per_capture.groupby("label", sort=True)]
     return pd.concat(parts).sort_values(["label", "image_id"]).reset_index(drop=True)
 
 
 def select_sample(dataset: str, settings: Settings, catalog: ClassCatalog) -> pd.DataFrame:
-    """The evaluation photos of a dataset: settings.per_class per class, with is_night."""
+    """The evaluation photos of a dataset (Settings.sample_sizes), with is_night."""
     meta = load_dataset(dataset, settings, catalog)
-    return fill_is_night(balanced_sample(meta, settings.per_class, settings.seed))
+    return fill_is_night(balanced_sample(meta, settings.per_class(dataset), settings.seed))
 
 
 # --- checks ------------------------------------------------------------------

@@ -1,13 +1,13 @@
 """Metrics and comparisons.
 
 The project rule is to compute every metric with the CNN project's shared
-module (src/metrics.py). load_shared_metrics() loads that file directly, so
-the numbers here use the same definitions as the B0 and ablation results.
+metrics module. vlm_eval/metrics.py is an unchanged copy of it (see README,
+"Files from the CNN project"), so the numbers here use the same definitions as
+the B0 results. The functions get the module as an argument (`metrics`).
 """
 
 from __future__ import annotations
 
-import importlib.util
 from pathlib import Path
 from types import ModuleType
 
@@ -15,23 +15,23 @@ import numpy as np
 import pandas as pd
 
 from .classes import ClassCatalog
-from .prompting import CONFIDENCE_LEVELS, INVALID
-from .runner import ERROR
-
-
-def load_shared_metrics(metrics_py: Path) -> ModuleType:
-    spec = importlib.util.spec_from_file_location("shared_metrics", metrics_py)
-    if spec is None or spec.loader is None:
-        raise FileNotFoundError(f"Shared metrics module not found: {metrics_py}")
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
+from .prompting import CONFIDENCE_LEVELS
 
 
 def _encode(res: pd.DataFrame, catalog: ClassCatalog) -> tuple[np.ndarray, np.ndarray]:
-    y_true = res["label"].map(catalog.index_of).to_numpy()
-    y_pred = res["pred_label"].map(catalog.index_of).to_numpy()
-    return y_true, y_pred
+    return catalog.encode(res["label"]), catalog.encode(res["pred_label"])
+
+
+def _headline(y_true: np.ndarray, y_pred: np.ndarray, metrics: ModuleType) -> dict[str, float]:
+    return {"macro_f1": metrics.macro_f1(y_true, y_pred),
+            "accuracy": metrics.accuracy(y_true, y_pred)}
+
+
+def _per_class_report(res: pd.DataFrame, catalog: ClassCatalog, metrics: ModuleType) -> pd.DataFrame:
+    """Per-class metrics of the classes that have photos in res."""
+    y_true, y_pred = _encode(res, catalog)
+    report = metrics.per_class_report(y_true, y_pred, list(catalog.codes))
+    return report[report["support"] > 0]
 
 
 def summarize(res: pd.DataFrame, catalog: ClassCatalog, metrics: ModuleType) -> pd.DataFrame:
@@ -40,14 +40,11 @@ def summarize(res: pd.DataFrame, catalog: ClassCatalog, metrics: ModuleType) -> 
     night = res["is_night"].to_numpy(dtype=bool)
     rows = {
         "images": len(res),
-        "macro_f1": metrics.macro_f1(y_true, y_pred),
-        "accuracy": metrics.accuracy(y_true, y_pred),
+        **_headline(y_true, y_pred, metrics),
         "macro_f1_day": metrics.subgroup_macro_f1(y_true, y_pred, ~night) if (~night).any() else np.nan,
         "macro_f1_night": metrics.subgroup_macro_f1(y_true, y_pred, night) if night.any() else np.nan,
         "recall_common": metrics.group_recall(y_true, y_pred, catalog.ids(catalog.common)),
         "recall_uncommon": metrics.group_recall(y_true, y_pred, catalog.ids(catalog.uncommon)),
-        "invalid_rate": float((res["pred_label"] == INVALID).mean()),
-        "error_rate": float((res["pred_label"] == ERROR).mean()),
         **_confidence_metrics(res),
         "mean_seconds_per_image": float(res["seconds"].mean()),
     }
@@ -81,20 +78,14 @@ def compare_runs(runs: dict[str, pd.DataFrame], catalog: ClassCatalog,
     overall, f1 = [], {}
     for name, res in runs.items():
         res = res[res["image_id"].isin(common)]
-        y_true, y_pred = _encode(res, catalog)
-        overall.append({"run": name, "samples": len(res),
-                        "macro_f1": metrics.macro_f1(y_true, y_pred),
-                        "accuracy": metrics.accuracy(y_true, y_pred),
+        overall.append({"run": name, "samples": len(res), **_headline(*_encode(res, catalog), metrics),
                         "accuracy_high_confidence": _accuracy(res[res["confidence"] == "high"])})
-        report = metrics.per_class_report(y_true, y_pred, list(catalog.codes))
-        f1[name] = report[report["support"] > 0].set_index("class")["f1"]
+        f1[name] = _per_class_report(res, catalog, metrics).set_index("class")["f1"]
     return pd.DataFrame(overall), pd.DataFrame(f1)
 
 
 def per_class(res: pd.DataFrame, catalog: ClassCatalog, metrics: ModuleType) -> pd.DataFrame:
-    y_true, y_pred = _encode(res, catalog)
-    report = metrics.per_class_report(y_true, y_pred, list(catalog.codes))
-    return report[report["support"] > 0].reset_index(drop=True)
+    return _per_class_report(res, catalog, metrics).reset_index(drop=True)
 
 
 def compare_with_b0(res: pd.DataFrame, predictions_dir: Path, runs_glob: str,
@@ -105,18 +96,13 @@ def compare_with_b0(res: pd.DataFrame, predictions_dir: Path, runs_glob: str,
     for csv_path in sorted(Path(predictions_dir).glob(runs_glob)):
         b0 = pd.read_csv(csv_path, dtype={"image_id": str, "capture_id": str})
         b0 = b0[b0["image_id"].isin(ids)]
-        rows.append(_score_row(csv_path.stem, b0["label"], b0["pred_label"], catalog, metrics))
-    rows.append(_score_row(f"VLM {res['model'].iloc[0]}", res["label"], res["pred_label"],
-                           catalog, metrics))
+        rows.append(_score_row(csv_path.stem, b0, catalog, metrics))
+    rows.append(_score_row(f"VLM {res['model'].iloc[0]}", res, catalog, metrics))
     return pd.DataFrame(rows)
 
 
-def _score_row(name, labels, preds, catalog, metrics) -> dict:
-    y_true = labels.map(catalog.index_of).to_numpy()
-    y_pred = preds.map(catalog.index_of).to_numpy()
-    return {"model": name, "images": len(y_true),
-            "macro_f1": metrics.macro_f1(y_true, y_pred),
-            "accuracy": metrics.accuracy(y_true, y_pred)}
+def _score_row(name: str, res: pd.DataFrame, catalog: ClassCatalog, metrics: ModuleType) -> dict:
+    return {"model": name, "images": len(res), **_headline(*_encode(res, catalog), metrics)}
 
 
 # --- MegaDetector pipeline ---------------------------------------------------
@@ -163,6 +149,23 @@ def pipeline_breakdown(res: pd.DataFrame) -> pd.DataFrame:
     return out
 
 
+def high_confidence_summary(res: pd.DataFrame, catalog: ClassCatalog,
+                            metrics: ModuleType) -> dict[str, float]:
+    """The scores on the photos that the model answered with "high" confidence only.
+
+    high_confidence_share is the share of all photos in this subset. Detector "blank"
+    answers have no confidence, so they are not in the subset.
+    """
+    subset = res[res["confidence"] == "high"]
+    values = summarize(subset, catalog, metrics).set_index("metric")["value"] if len(subset) else {}
+    keys = ["images", "macro_f1", "accuracy", "macro_f1_day", "macro_f1_night", "recall_common",
+            "recall_uncommon", "mean_seconds_per_image"]
+    return {"high_confidence_share": len(subset) / max(len(res), 1),
+            **{k: (values[k] if len(subset) else np.nan) for k in keys},
+            "classes_present": int(subset["label"].nunique()),
+            "night_images": int(subset["is_night"].astype(bool).sum())}
+
+
 # --- all runs ------------------------------------------------------------------
 def summary_table(output_dir: Path, prefixes: dict[str, str]) -> pd.DataFrame:
     """One row per saved run summary. prefixes: {display name: run-name prefix}."""
@@ -170,6 +173,8 @@ def summary_table(output_dir: Path, prefixes: dict[str, str]) -> pd.DataFrame:
     for name, prefix in prefixes.items():
         for path in sorted(Path(output_dir).glob(f"{prefix}*_summary.csv")):
             values = pd.read_csv(path).set_index("metric")["value"]
-            rows.append({"evaluation": name, "run": path.stem.removesuffix("_summary"),
+            run = path.stem.removesuffix("_summary")
+            label = f"{name} (present classes only)" if "_present" in run else name
+            rows.append({"evaluation": label, "run": run,
                          **values.to_dict()})
     return pd.DataFrame(rows)

@@ -1,3 +1,0 @@
-run,samples,macro_f1,accuracy,accuracy_high_confidence
-megadetector (this notebook),229,0.8035,0.8559,0.9898
-highres_base_qwen3.5-9b_n50_frame_px1024_enh_hints2_site,229,0.8293,0.7511,0.7404

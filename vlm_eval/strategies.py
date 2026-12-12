@@ -52,7 +52,8 @@ class FrameStrategy:
     """One full photo per request, resized to `side` (up or down); no detector.
 
     answer_codes: if given, the answer list has only these codes (for example the
-    classes of a photo set, like a species list of a site).
+    species list of a camera site). Never make this list from the labels of the
+    photos that you score: that gives the model test-label information.
     """
     side: int
     enhanced: bool
@@ -63,7 +64,7 @@ class FrameStrategy:
     def name(self) -> str:
         hints = f"_hints{HINTS_VERSION}" if self.species_hints else ""
         return (f"frame_px{self.side}{'_enh' if self.enhanced else ''}{hints}"
-                f"{'_site' if self.answer_codes else ''}")
+                f"{'_present' if self.answer_codes else ''}")
 
     def excluded_codes(self, catalog: ClassCatalog) -> tuple[str, ...]:
         if not self.answer_codes:

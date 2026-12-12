@@ -1,0 +1,42 @@
+{
+  "written": "2026-12-11T22:33:40",
+  "python": "3.13.11",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "requests": "2.34.2",
+    "pillow": "13.0.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "megadetector": "10.0.29",
+    "torch": "2.15.0+cu132",
+    "torchvision": "0.29.2+cu132",
+    "nbclient": "0.11.0",
+    "nbformat": "5.11.1",
+    "pyyaml": "6.0.4",
+    "ipywidgets": "8.1.9"
+  },
+  "ollama": {
+    "version": "0.40.21",
+    "models": {
+      "qwen3.5:9b": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90"
+    }
+  },
+  "git_commit": "8cdd4054a56eac8f287406bc00b1dd66331bee5b-dirty",
+  "settings": {
+    "images_root": "<images_root from config.yml>",
+    "own_images_root": "<own_images_root from config.yml>",
+    "output_dir": "results",
+    "ollama_url": "http://localhost:11434",
+    "model": "qwen3.5:9b",
+    "num_ctx": "4096",
+    "timeout_s": "300.0",
+    "min_ollama_version": "0.12.7",
+    "sample_sizes": "{'lowres': None, 'highres': 50}",
+    "seed": "0",
+    "present_classes_only": "{'lowres': False, 'highres': True}",
+    "metadata_run": "B0_baseline_grouped_s42.csv",
+    "b0_runs_glob": "B0_baseline_grouped_s*.csv"
+  }
+}
